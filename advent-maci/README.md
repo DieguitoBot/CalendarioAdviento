@@ -41,7 +41,7 @@ Los textos están en `src/content/`. Editar el contenido entre comillas, conserv
 
 | Archivo | Contenido editable |
 | --- | --- |
-| `siteConfig.ts` | Destinataria, firma, año, zona IANA, bienvenida, personaje y fotos opcionales |
+| `siteConfig.ts` | Destinataria, firma, año, zona IANA, bienvenida y personaje |
 | `letters.ts` | Carta del día 1, día 6 y carta final completa |
 | `calendar.ts` | Los 24 títulos, regalos y personajes asociados |
 | `music.ts` | Título, artista, enlace oficial y dedicatoria musical |
@@ -50,15 +50,7 @@ Los textos están en `src/content/`. Editar el contenido entre comillas, conserv
 
 Para cambiar de destinataria, revisar también las cartas y títulos que incluyen su nombre: se han dejado como texto natural editable, no se sustituyen palabras dentro de una carta automáticamente.
 
-Las fotografías son **opcionales**. No se inventan recuerdos. Copiar fotos autorizadas en `public/photos/` y añadir entradas a `siteConfig.photos`:
-
-```ts
-photos: [
-  { src: './photos/mi-foto.webp', caption: 'Un momento que quiero guardar' },
-],
-```
-
-Con la lista vacía, el álbum usa únicamente ilustraciones del calendario y lo indica de forma expresa. Evitar URLs externas para mantener la privacidad y no perder fotografías al abrir una tarjeta sin conexión.
+Las fotografías son **opcionales**. Se gestionan exclusivamente desde `src/content/personal.json`, con rutas bajo `assets/personal/photos/`, y requieren autorización expresa de publicación. La [guía de personalización](./PERSONALIZATION.md) contiene los ejemplos completos. Sin fotos, el calendario muestra ilustraciones y las identifica como tales. No se inventan recuerdos ni se añade un editor para visitantes.
 
 ## Recursos de Antigravity
 
@@ -116,3 +108,9 @@ reports/              Evidencia de las verificaciones realizadas
 ```
 
 Para una revisión de lógica sin Vitest, `node scripts/check-offline.cjs` utiliza TypeScript instalado localmente. Puede indicarse una instalación alternativa con `TYPESCRIPT_PATH=/ruta/typescript.js`. Esta comprobación ejecuta servicios reales de fechas y almacenamiento con aserciones de Node; **no sustituye** Vitest ni las pruebas en navegador.
+
+## Fotos, videos, audio y cartas de cualquier día
+
+La nueva configuración central es [`src/content/personal.json`](./src/content/personal.json). La [guía detallada de personalización](./PERSONALIZATION.md) explica cómo añadir, reemplazar y retirar recursos, autorizar su publicación y actualizar el regalo durante diciembre sin borrar el progreso. Incluye la galería Polaroid del día 24 y alternativas para contenido que necesite privacidad real.
+
+La edición se realiza exclusivamente desde una cuenta con permiso de escritura en GitHub; la página para visitantes no contiene un administrador ni controles de subida.

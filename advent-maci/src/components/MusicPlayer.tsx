@@ -10,7 +10,7 @@ export default function MusicPlayer() {
     const [error, setError] = useState('');
     const [volume, saveVolume] = useSaved('volume', .35, v => typeof v === 'number' && v >= 0 && v <= 1);
     const [muted, saveMuted] = useSaved('muted', false, v => typeof v === 'boolean');
-    useEffect(() => { box.current = new MusicBox(); const hide = () => { if (document.hidden) {
+    useEffect(() => { box.current = new MusicBox(() => setPlaying(false)); const hide = () => { if (document.hidden) {
         box.current?.pause();
         setPlaying(false);
     } }; document.addEventListener('visibilitychange', hide); return () => { box.current?.dispose(); document.removeEventListener('visibilitychange', hide); }; }, []);

@@ -2237,3 +2237,42 @@ footer .text-button {
     font-size:1rem
   }
 }
+
+/* Colección personal: la misma composición con una foto o con muchas. */
+.personal-content { margin: 32px auto; max-width: 680px; }
+.personal-message { white-space: pre-line; font-size: 1rem; line-height: 1.9; }
+.personal-gallery { margin: 36px 0; padding: 26px 14px; border-top: 1px dashed var(--line); border-bottom: 1px dashed var(--line); }
+.personal-gallery-heading { display: flex; align-items: center; justify-content: center; gap: 18px; margin-bottom: 30px; }
+.personal-gallery-heading > img { width: 75px; height: 90px; object-fit: contain; transform: rotate(-6deg); }
+.personal-gallery-heading h3 { margin: 8px 0 0; font-size: 1.65rem; }
+.personal-gallery-heading svg { color: var(--accent); }
+.personal-polaroids { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); align-items: start; gap: 28px 20px; padding: 10px 8px; }
+.personal-polaroid { margin: 0; position: relative; padding: 12px 12px 18px; border: 1px solid #e5c4d3; background: white; box-shadow: 0 4px 8px #651b4008; transform: rotate(-2deg); width: 100%; max-width: 300px; justify-self: center; }
+.personal-polaroid:nth-child(even) { transform: rotate(2deg); }
+.personal-polaroid .polaroid-tape { position: absolute; width: 100px; height: 29px; object-fit: contain; top: -14px; left: calc(50% - 50px); z-index: 1; }
+.personal-polaroid .personal-photo { width: 100%; aspect-ratio: 1; height: auto; object-fit: cover; background: var(--pastel-pink); }
+.personal-polaroid figcaption { font: 700 1.35rem/1.5 'Dancing Script', cursive; margin-top: 12px; overflow-wrap: anywhere; }
+.personal-polaroid small { display: block; color: var(--muted); font-size: .8rem; margin-top: 5px; }
+.personal-media { text-align: left; margin: 28px 0; padding: 20px; background: #fff0f5; border: 1px solid var(--line); border-radius: 12px; }
+.personal-media > figcaption { font-weight: 700; margin-bottom: 14px; }
+.personal-media video, .personal-media audio { width: 100%; display: block; max-height: 460px; border-radius: 8px; }
+.personal-media video { background: #3c172b; }
+.personal-media p, .personal-media details { margin: 14px 0 0; font-size: 1rem; white-space: pre-line; }
+.personal-media summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; text-decoration: underline; }
+.personal-song { padding: 25px 18px; margin: 24px 0; border: 1px dashed var(--line); border-radius: 12px; }
+.personal-song .eyebrow { justify-content: center; }
+.personal-song h3 { margin: 12px 0; overflow-wrap: anywhere; }
+.personal-song .secondary { font-size: .85rem; }
+.personal-letter { margin-top: 30px; }
+@media(max-width: 639px) {
+  .personal-gallery { padding: 24px 0; }
+  .personal-gallery-heading { gap: 12px; }
+  .personal-gallery-heading h3 { font-size: 1.35rem; }
+  .personal-gallery-heading > img { width: 58px; height: 75px; }
+  .personal-polaroids { grid-template-columns: minmax(0, 1fr); padding: 10px 15px; }
+  .personal-polaroid { max-width: 270px; }
+  .personal-media { padding: 15px; }
+}
+.personal-photo.illustrated { object-position: right bottom; }
+.personal-polaroid.reveal { animation-name: personal-photo-reveal; }
+@keyframes personal-photo-reveal { from { opacity: 0; } to { opacity: 1; } }

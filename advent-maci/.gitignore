@@ -3,3 +3,10 @@ dist/
 test-results/
 playwright-report/
 *.tsbuildinfo
+
+# Los archivos personales se añaden deliberadamente, tras autorizar su publicación.
+assets/personal/photos/*
+assets/personal/videos/*
+assets/personal/audio/*
+assets/personal/letters/*
+!assets/personal/**/.gitkeep

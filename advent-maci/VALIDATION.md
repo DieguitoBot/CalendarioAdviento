@@ -46,3 +46,9 @@ Habilitar las dependencias y la ejecución local, ejecutar instalación, Vitest,
 ## Publicación solicitada posteriormente
 
 Se añadió el workflow `.github/workflows/pages.yml` en la raíz del repositorio. Ejecuta auditoría, Vitest, build y Playwright contra producción antes de publicar. Las comprobaciones de este documento describen la validación local inicial; los resultados posteriores y sus capturas se consultan en GitHub Actions, en el artefacto `validacion-calendario`.
+
+## Resultados remotos y personalización
+
+La ejecución de Actions del commit `63bd6411af29352e5e20359732357e5103667605` superó instalación, auditoría, pruebas unitarias, compilación, las 21 pruebas de navegador y despliegue en Pages. Se corrigió el ciclo de foco del modal detectado en la primera ejecución. Esto resuelve la limitación de ejecución local para esa versión; las capturas se generan como artefactos remotos, sin que se afirme una inspección visual manual local.
+
+La extensión multimedia añade configuración de 24 días, validación de rutas y autorizaciones, reproductores sin autoplay, coordinación de audio, galería Polaroid y pruebas adicionales. No cambia las claves de LocalStorage. Su estado posterior se consulta en el workflow del commit correspondiente. No se añadieron fotos, videos, audios o cartas personales reales.

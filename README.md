@@ -13,3 +13,5 @@ En **Settings → Pages → Build and deployment → Source**, seleccionar **Git
 Dirección prevista, una vez que GitHub confirme el despliegue: **https://dieguitobot.github.io/CalendarioAdviento/**. El sitio sirve la misma experiencia responsive en computadora y teléfono; no requiere instalar una aplicación.
 
 Las capturas reales, los informes y el `package-lock.json` generado en el primer build se conservan en el artefacto **validacion-calendario** de cada ejecución. La dirección prevista no constituye una confirmación de que el despliegue ya esté activo.
+
+La [guía de personalización multimedia](./advent-maci/PERSONALIZATION.md) permite administrar fotos, videos, audios, canciones y mensajes de los 24 días desde la cuenta del propietario. No hay un editor público ni fotografías personales publicadas.
