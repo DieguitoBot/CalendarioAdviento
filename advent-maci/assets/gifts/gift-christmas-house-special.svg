@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <g stroke-linecap="round" stroke-linejoin="round">
+
+    <circle cx="100" cy="112" r="78" fill="#FFE5EF" opacity="0.55"/>
+    
+    <!-- Special sparkle halo -->
+    <path d="M26 36 L29 44 L37 47 L29 50 L26 58 L23 50 L15 47 L23 44 Z" fill="#F43EB5" stroke="#651B40" stroke-width="2"/>
+    <path d="M172 30 L175 39 L184 42 L175 45 L172 54 L169 45 L160 42 L169 39 Z" fill="#F1255E" stroke="#651B40" stroke-width="2"/>
+    <path d="M178 130 L180 136 L186 138 L180 140 L178 146 L176 140 L170 138 L176 136 Z" fill="#FFD9E8" stroke="#651B40" stroke-width="1.8"/>
+    <circle cx="24" cy="136" r="4.5" fill="#FFD9E8" stroke="#651B40" stroke-width="1.8"/>
+    <path d="M100 18 C100 18 91 12 91 7 C91 4 94 2 97 3.5 C98.5 4.2 99.4 5.2 100 6.5 C100.6 5.2 101.5 4.2 103 3.5 C106 2 109 4 109 7 C109 12 100 18 100 18 Z" fill="#F1255E" stroke="#651B40" stroke-width="1.8"/>
+
+    
+    <rect x="44" y="92" width="112" height="84" rx="10" fill="#FFE5EF" stroke="#651B40" stroke-width="4.5"/>
+    <!-- Door -->
+    <path d="M84 176 V134 A16 16 0 0 1 116 134 V176 Z" fill="#F1255E" stroke="#651B40" stroke-width="3.8"/>
+    <circle cx="107" cy="154" r="3" fill="#FFFFFF"/>
+    <!-- Cozy windows -->
+    <rect x="55" y="114" width="20" height="22" rx="5" fill="#FFF9FC" stroke="#651B40" stroke-width="3"/>
+    <rect x="125" y="114" width="20" height="22" rx="5" fill="#FFF9FC" stroke="#651B40" stroke-width="3"/>
+    <path d="M65 114 V136 M55 125 H75 M135 114 V136 M125 125 H145" stroke="#651B40" stroke-width="2"/>
+
+    
+    <path d="M28 98 L100 36 L172 98 Z" fill="#F43EB5" stroke="#651B40" stroke-width="4.5"/>
+    <path d="M28 98 Q46 110 64 98 Q82 110 100 98 Q118 110 136 98 Q154 110 172 98 L100 36 Z" fill="#FFFFFF" stroke="#651B40" stroke-width="4" opacity="0.92"/>
+    <path d="M96 72 C86 62 76 66 79 74 C81 79 89 78 96 74 Z" fill="#EA180B" stroke="#651B40" stroke-width="2.6"/>
+    <path d="M104 72 C114 62 124 66 121 74 C119 79 111 78 104 74 Z" fill="#EA180B" stroke="#651B40" stroke-width="2.6"/>
+    <circle cx="100" cy="73" r="5" fill="#F11737" stroke="#651B40" stroke-width="2.4"/>
+
+
+  </g>
+</svg>

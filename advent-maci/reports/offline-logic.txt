@@ -1,0 +1,1 @@
+18 comprobaciones de lógica pasaron usando Node y TypeScript 6.0.3. No es una ejecución de Vitest.

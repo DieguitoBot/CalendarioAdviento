@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <g stroke-linecap="round" stroke-linejoin="round">
+
+    <circle cx="80" cy="84" r="54" fill="#FFFFFF" stroke="#651B40" stroke-width="4"/>
+    <circle cx="80" cy="84" r="45" fill="#FFE5EF" stroke="#F43EB5" stroke-width="2.5" stroke-dasharray="6 5"/>
+    <path d="M80 114 C80 114 48 94 48 72 C48 59 58 51 69 54 C74 55 78 59 80 64 C82 59 86 55 91 54 C102 51 112 59 112 72 C112 94 80 114 80 114 Z" fill="#F1255E" stroke="#651B40" stroke-width="3.6"/>
+    <!-- Cute top bow -->
+    <path d="M77 32 C64 18 48 22 52 33 C55 40 67 38 77 34 Z" fill="#EA180B" stroke="#651B40" stroke-width="3"/>
+    <path d="M83 32 C96 18 112 22 108 33 C105 40 93 38 83 34 Z" fill="#EA180B" stroke="#651B40" stroke-width="3"/>
+    <circle cx="80" cy="33" r="6" fill="#F11737" stroke="#651B40" stroke-width="2.8"/>
+
+  </g>
+</svg>

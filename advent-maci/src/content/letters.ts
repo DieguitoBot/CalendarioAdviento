@@ -1,0 +1,5 @@
+export const letters = {
+    first: 'Hola, Maci. Quería comenzar diciembre regalándote algo diferente. No sabía exactamente cuál sería la mejor manera de hacerlo, así que decidí preparar un pequeño detalle para cada día. Espero que encuentres aquí muchas razones para sonreír',
+    sixth: 'Maci, esta es una carta sin una gran ocasión. A veces basta con querer hacerle un poquito más bonito el día a alguien. Ojalá este pequeño rincón te acompañe con calma, a tu ritmo y sin ninguna obligación. Hoy te dejo unas palabras sencillas: qué bonito poder dedicarte este detalle.',
+    final: 'Maci, quería que este diciembre tuviera algo diferente para ti. Por eso preparé estas pequeñas sorpresas, pensando en que quizá alguna pudiera alegrarte el día.\n\nEspero que hayas disfrutado recorriendo este pequeño calendario. Entre canciones, flores, estrellas y cartas, quise dejarte un poquito de cariño en cada detalle.\n\nGracias por ser alguien a quien me nace dedicarle cosas bonitas.\n\nTe deseo una Navidad llena de tranquilidad, sonrisas y momentos que quieras recordar',
+};

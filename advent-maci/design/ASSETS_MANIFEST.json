@@ -1,0 +1,1274 @@
+{
+  "project": "24 Days with Maci",
+  "title": "Un diciembre especial para ti",
+  "generatedAt": "2026-12-01",
+  "verificationNote": "Programmatically generated from existing files on disk. Zero non-existent files are listed in 'assets'.",
+  "summary": {
+    "existingAssetFiles": 130,
+    "totalSizeBytes": 752836,
+    "totalSizeKB": 735.19,
+    "pendingRasterFiles": 29,
+    "countsByCategory": {
+      "hero": 2,
+      "characters": 6,
+      "decorations": 19,
+      "gifts": 18,
+      "backgrounds": 8,
+      "days": 0,
+      "interactions": 58,
+      "icons": 16,
+      "music": 2,
+      "references": 1
+    }
+  },
+  "assets": {
+    "hero": [
+      {
+        "path": "assets/hero/hero-desktop.webp",
+        "format": "webp",
+        "sizeBytes": 80792,
+        "width": 1376,
+        "height": 768,
+        "transparent": false,
+        "mode": "RGB"
+      },
+      {
+        "path": "assets/hero/hero-mobile.webp",
+        "format": "webp",
+        "sizeBytes": 76418,
+        "width": 768,
+        "height": 1376,
+        "transparent": false,
+        "mode": "RGB"
+      }
+    ],
+    "characters": [
+      {
+        "path": "assets/characters/hk-giving-gift.webp",
+        "format": "webp",
+        "sizeBytes": 54248,
+        "width": 635,
+        "height": 768,
+        "transparent": true,
+        "mode": "RGBA"
+      },
+      {
+        "path": "assets/characters/hk-holding-letter.webp",
+        "format": "webp",
+        "sizeBytes": 55072,
+        "width": 615,
+        "height": 768,
+        "transparent": true,
+        "mode": "RGBA"
+      },
+      {
+        "path": "assets/characters/hk-hugging-heart.webp",
+        "format": "webp",
+        "sizeBytes": 52642,
+        "width": 648,
+        "height": 768,
+        "transparent": true,
+        "mode": "RGBA"
+      },
+      {
+        "path": "assets/characters/hk-listening-music.webp",
+        "format": "webp",
+        "sizeBytes": 46550,
+        "width": 716,
+        "height": 759,
+        "transparent": true,
+        "mode": "RGBA"
+      },
+      {
+        "path": "assets/characters/hk-sleeping-blanket.webp",
+        "format": "webp",
+        "sizeBytes": 45126,
+        "width": 717,
+        "height": 718,
+        "transparent": true,
+        "mode": "RGBA"
+      },
+      {
+        "path": "assets/characters/hk-waving.webp",
+        "format": "webp",
+        "sizeBytes": 35376,
+        "width": 641,
+        "height": 745,
+        "transparent": true,
+        "mode": "RGBA"
+      }
+    ],
+    "decorations": [
+      {
+        "path": "assets/decorations/bow-pink.svg",
+        "format": "svg",
+        "sizeBytes": 1271,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/bow-red.svg",
+        "format": "svg",
+        "sizeBytes": 1271,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/candy-cane.svg",
+        "format": "svg",
+        "sizeBytes": 1174,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/christmas-branch.svg",
+        "format": "svg",
+        "sizeBytes": 1358,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/decorative-ribbon.svg",
+        "format": "svg",
+        "sizeBytes": 427,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/fairy-lights.svg",
+        "format": "svg",
+        "sizeBytes": 1394,
+        "width": 160,
+        "height": 110,
+        "viewBox": "0 0 160 110",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/flower-petals.svg",
+        "format": "svg",
+        "sizeBytes": 1236,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/gift-medium.svg",
+        "format": "svg",
+        "sizeBytes": 1041,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/gift-small.svg",
+        "format": "svg",
+        "sizeBytes": 771,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/gift-tag.svg",
+        "format": "svg",
+        "sizeBytes": 772,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/gingerbread-cookie.svg",
+        "format": "svg",
+        "sizeBytes": 1577,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/heart-wax-seal.svg",
+        "format": "svg",
+        "sizeBytes": 741,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/heart.svg",
+        "format": "svg",
+        "sizeBytes": 502,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/kawaii-sticker.svg",
+        "format": "svg",
+        "sizeBytes": 879,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/polaroid-frame.svg",
+        "format": "svg",
+        "sizeBytes": 761,
+        "width": 160,
+        "height": 168,
+        "viewBox": "0 0 160 168",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/romantic-envelope.svg",
+        "format": "svg",
+        "sizeBytes": 627,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/snowflake.svg",
+        "format": "svg",
+        "sizeBytes": 4004,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/star.svg",
+        "format": "svg",
+        "sizeBytes": 697,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      },
+      {
+        "path": "assets/decorations/tree-ornament.svg",
+        "format": "svg",
+        "sizeBytes": 849,
+        "width": 160,
+        "height": 160,
+        "viewBox": "0 0 160 160",
+        "transparent": true
+      }
+    ],
+    "gifts": [
+      {
+        "path": "assets/gifts/gift-christmas-house-closed.svg",
+        "format": "svg",
+        "sizeBytes": 1348,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-christmas-house-open.svg",
+        "format": "svg",
+        "sizeBytes": 2050,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-christmas-house-special.svg",
+        "format": "svg",
+        "sizeBytes": 2164,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-envelope-seal-closed.svg",
+        "format": "svg",
+        "sizeBytes": 769,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-envelope-seal-open.svg",
+        "format": "svg",
+        "sizeBytes": 784,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-envelope-seal-special.svg",
+        "format": "svg",
+        "sizeBytes": 1574,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-hello-kitty-closed.svg",
+        "format": "svg",
+        "sizeBytes": 1536,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-hello-kitty-open.svg",
+        "format": "svg",
+        "sizeBytes": 2188,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-hello-kitty-special.svg",
+        "format": "svg",
+        "sizeBytes": 2264,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-pink-red-bow-closed.svg",
+        "format": "svg",
+        "sizeBytes": 793,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-pink-red-bow-open.svg",
+        "format": "svg",
+        "sizeBytes": 1618,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-pink-red-bow-special.svg",
+        "format": "svg",
+        "sizeBytes": 1598,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-red-white-bow-closed.svg",
+        "format": "svg",
+        "sizeBytes": 1043,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-red-white-bow-open.svg",
+        "format": "svg",
+        "sizeBytes": 1868,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-red-white-bow-special.svg",
+        "format": "svg",
+        "sizeBytes": 1848,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-stars-snow-closed.svg",
+        "format": "svg",
+        "sizeBytes": 1234,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-stars-snow-open.svg",
+        "format": "svg",
+        "sizeBytes": 2059,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      },
+      {
+        "path": "assets/gifts/gift-stars-snow-special.svg",
+        "format": "svg",
+        "sizeBytes": 2039,
+        "width": 200,
+        "height": 200,
+        "viewBox": "0 0 200 200",
+        "transparent": true
+      }
+    ],
+    "backgrounds": [
+      {
+        "path": "assets/backgrounds/bg-cozy-christmas-room.webp",
+        "format": "webp",
+        "sizeBytes": 12894,
+        "width": 1280,
+        "height": 720,
+        "transparent": false,
+        "mode": "RGB"
+      },
+      {
+        "path": "assets/backgrounds/bg-craft-paper.webp",
+        "format": "webp",
+        "sizeBytes": 34276,
+        "width": 1280,
+        "height": 720,
+        "transparent": false,
+        "mode": "RGB"
+      },
+      {
+        "path": "assets/backgrounds/bg-handwritten-letter-paper.webp",
+        "format": "webp",
+        "sizeBytes": 32758,
+        "width": 1000,
+        "height": 1200,
+        "transparent": false,
+        "mode": "RGB"
+      },
+      {
+        "path": "assets/backgrounds/bg-kawaii-christmas-pattern.webp",
+        "format": "webp",
+        "sizeBytes": 11634,
+        "width": 800,
+        "height": 800,
+        "transparent": false,
+        "mode": "RGB"
+      },
+      {
+        "path": "assets/backgrounds/bg-pastel-pink-paper.webp",
+        "format": "webp",
+        "sizeBytes": 15954,
+        "width": 1280,
+        "height": 720,
+        "transparent": false,
+        "mode": "RGB"
+      },
+      {
+        "path": "assets/backgrounds/bg-rosy-starry-night.webp",
+        "format": "webp",
+        "sizeBytes": 30342,
+        "width": 1280,
+        "height": 720,
+        "transparent": false,
+        "mode": "RGB"
+      },
+      {
+        "path": "assets/backgrounds/bg-snow-on-pink.webp",
+        "format": "webp",
+        "sizeBytes": 8182,
+        "width": 1280,
+        "height": 720,
+        "transparent": false,
+        "mode": "RGB"
+      },
+      {
+        "path": "assets/backgrounds/bg-white-tiny-hearts.webp",
+        "format": "webp",
+        "sizeBytes": 12896,
+        "width": 800,
+        "height": 800,
+        "transparent": false,
+        "mode": "RGB"
+      }
+    ],
+    "days": [],
+    "interactions": {
+      "bouquet": [
+        {
+          "path": "assets/interactions/bouquet/bouquet-wrap-back.svg",
+          "format": "svg",
+          "sizeBytes": 331,
+          "width": 200,
+          "height": 200,
+          "viewBox": "0 0 200 200",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/bouquet/bouquet-wrap-front.svg",
+          "format": "svg",
+          "sizeBytes": 738,
+          "width": 200,
+          "height": 200,
+          "viewBox": "0 0 200 200",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/bouquet/flower-babysbreath.svg",
+          "format": "svg",
+          "sizeBytes": 790,
+          "width": 120,
+          "height": 200,
+          "viewBox": "0 0 120 200",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/bouquet/flower-camellia.svg",
+          "format": "svg",
+          "sizeBytes": 799,
+          "width": 120,
+          "height": 200,
+          "viewBox": "0 0 120 200",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/bouquet/flower-rose.svg",
+          "format": "svg",
+          "sizeBytes": 703,
+          "width": 120,
+          "height": 200,
+          "viewBox": "0 0 120 200",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/bouquet/flower-tulip.svg",
+          "format": "svg",
+          "sizeBytes": 591,
+          "width": 120,
+          "height": 200,
+          "viewBox": "0 0 120 200",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/bouquet/heart-pick.svg",
+          "format": "svg",
+          "sizeBytes": 486,
+          "width": 120,
+          "height": 200,
+          "viewBox": "0 0 120 200",
+          "transparent": true
+        }
+      ],
+      "christmas-tree": [
+        {
+          "path": "assets/interactions/christmas-tree/bare-pink-tree.svg",
+          "format": "svg",
+          "sizeBytes": 1311,
+          "width": 320,
+          "height": 410,
+          "viewBox": "0 0 320 410",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/christmas-tree/garland-lights.svg",
+          "format": "svg",
+          "sizeBytes": 565,
+          "width": 220,
+          "height": 74,
+          "viewBox": "0 0 220 74",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/christmas-tree/ornament-bauble.svg",
+          "format": "svg",
+          "sizeBytes": 486,
+          "width": 80,
+          "height": 80,
+          "viewBox": "0 0 80 80",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/christmas-tree/ornament-bell.svg",
+          "format": "svg",
+          "sizeBytes": 441,
+          "width": 80,
+          "height": 80,
+          "viewBox": "0 0 80 80",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/christmas-tree/ornament-bow.svg",
+          "format": "svg",
+          "sizeBytes": 535,
+          "width": 80,
+          "height": 80,
+          "viewBox": "0 0 80 80",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/christmas-tree/ornament-heart.svg",
+          "format": "svg",
+          "sizeBytes": 488,
+          "width": 80,
+          "height": 80,
+          "viewBox": "0 0 80 80",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/christmas-tree/tree-star-topper.svg",
+          "format": "svg",
+          "sizeBytes": 417,
+          "width": 120,
+          "height": 120,
+          "viewBox": "0 0 120 120",
+          "transparent": true
+        }
+      ],
+      "constellation": [
+        {
+          "path": "assets/interactions/constellation/constellation-heart-guide.svg",
+          "format": "svg",
+          "sizeBytes": 380,
+          "width": 300,
+          "height": 280,
+          "viewBox": "0 0 300 280",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/constellation/shooting-star.svg",
+          "format": "svg",
+          "sizeBytes": 551,
+          "width": 190,
+          "height": 110,
+          "viewBox": "0 0 190 110",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/constellation/star-node-dim.svg",
+          "format": "svg",
+          "sizeBytes": 282,
+          "width": 80,
+          "height": 80,
+          "viewBox": "0 0 80 80",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/constellation/star-node-lit.svg",
+          "format": "svg",
+          "sizeBytes": 450,
+          "width": 80,
+          "height": 80,
+          "viewBox": "0 0 80 80",
+          "transparent": true
+        }
+      ],
+      "envelope": [
+        {
+          "path": "assets/interactions/envelope/envelope-back.svg",
+          "format": "svg",
+          "sizeBytes": 254,
+          "width": 280,
+          "height": 200,
+          "viewBox": "0 0 280 200",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/envelope/envelope-flap-closed.svg",
+          "format": "svg",
+          "sizeBytes": 234,
+          "width": 280,
+          "height": 120,
+          "viewBox": "0 0 280 120",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/envelope/envelope-flap-open.svg",
+          "format": "svg",
+          "sizeBytes": 234,
+          "width": 280,
+          "height": 120,
+          "viewBox": "0 0 280 120",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/envelope/envelope-front-pocket.svg",
+          "format": "svg",
+          "sizeBytes": 388,
+          "width": 280,
+          "height": 200,
+          "viewBox": "0 0 280 200",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/envelope/letter-insert.svg",
+          "format": "svg",
+          "sizeBytes": 735,
+          "width": 260,
+          "height": 320,
+          "viewBox": "0 0 260 320",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/envelope/wax-seal.svg",
+          "format": "svg",
+          "sizeBytes": 522,
+          "width": 100,
+          "height": 100,
+          "viewBox": "0 0 100 100",
+          "transparent": true
+        }
+      ],
+      "gachapon": [
+        {
+          "path": "assets/interactions/gachapon/capsule-cream.svg",
+          "format": "svg",
+          "sizeBytes": 495,
+          "width": 80,
+          "height": 80,
+          "viewBox": "0 0 80 80",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/gachapon/capsule-opened-note.svg",
+          "format": "svg",
+          "sizeBytes": 543,
+          "width": 160,
+          "height": 140,
+          "viewBox": "0 0 160 140",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/gachapon/capsule-pink.svg",
+          "format": "svg",
+          "sizeBytes": 495,
+          "width": 80,
+          "height": 80,
+          "viewBox": "0 0 80 80",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/gachapon/capsule-red.svg",
+          "format": "svg",
+          "sizeBytes": 495,
+          "width": 80,
+          "height": 80,
+          "viewBox": "0 0 80 80",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/gachapon/machine-body.svg",
+          "format": "svg",
+          "sizeBytes": 1908,
+          "width": 240,
+          "height": 344,
+          "viewBox": "0 0 240 344",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/gachapon/machine-knob.svg",
+          "format": "svg",
+          "sizeBytes": 422,
+          "width": 80,
+          "height": 80,
+          "viewBox": "0 0 80 80",
+          "transparent": true
+        }
+      ],
+      "garden": [
+        {
+          "path": "assets/interactions/garden/butterfly.svg",
+          "format": "svg",
+          "sizeBytes": 755,
+          "width": 80,
+          "height": 80,
+          "viewBox": "0 0 80 80",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/garden/garden-stage-1-sprout.svg",
+          "format": "svg",
+          "sizeBytes": 554,
+          "width": 200,
+          "height": 190,
+          "viewBox": "0 0 200 190",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/garden/garden-stage-2-buds.svg",
+          "format": "svg",
+          "sizeBytes": 649,
+          "width": 200,
+          "height": 190,
+          "viewBox": "0 0 200 190",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/garden/garden-stage-3-bloom.svg",
+          "format": "svg",
+          "sizeBytes": 889,
+          "width": 200,
+          "height": 190,
+          "viewBox": "0 0 200 190",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/garden/garden-stage-4-magical.svg",
+          "format": "svg",
+          "sizeBytes": 1678,
+          "width": 200,
+          "height": 190,
+          "viewBox": "0 0 200 190",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/garden/watering-can.svg",
+          "format": "svg",
+          "sizeBytes": 752,
+          "width": 150,
+          "height": 130,
+          "viewBox": "0 0 150 130",
+          "transparent": true
+        }
+      ],
+      "greeting-card": [
+        {
+          "path": "assets/interactions/greeting-card/card-cover.svg",
+          "format": "svg",
+          "sizeBytes": 963,
+          "width": 240,
+          "height": 300,
+          "viewBox": "0 0 240 300",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/greeting-card/card-inner-frame.svg",
+          "format": "svg",
+          "sizeBytes": 623,
+          "width": 240,
+          "height": 300,
+          "viewBox": "0 0 240 300",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/greeting-card/card-seal-stamp.svg",
+          "format": "svg",
+          "sizeBytes": 569,
+          "width": 100,
+          "height": 112,
+          "viewBox": "0 0 100 112",
+          "transparent": true
+        }
+      ],
+      "memories": [
+        {
+          "path": "assets/interactions/memories/album-cover.svg",
+          "format": "svg",
+          "sizeBytes": 835,
+          "width": 240,
+          "height": 300,
+          "viewBox": "0 0 240 300",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/memories/polaroid-overlay.svg",
+          "format": "svg",
+          "sizeBytes": 460,
+          "width": 220,
+          "height": 270,
+          "viewBox": "0 0 220 270",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/memories/scrapbook-corner.svg",
+          "format": "svg",
+          "sizeBytes": 244,
+          "width": 76,
+          "height": 76,
+          "viewBox": "0 0 76 76",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/memories/washi-tape-hearts.svg",
+          "format": "svg",
+          "sizeBytes": 851,
+          "width": 200,
+          "height": 56,
+          "viewBox": "0 0 200 56",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/memories/washi-tape-pink.svg",
+          "format": "svg",
+          "sizeBytes": 554,
+          "width": 200,
+          "height": 56,
+          "viewBox": "0 0 200 56",
+          "transparent": true
+        }
+      ],
+      "music-player": [
+        {
+          "path": "assets/interactions/music-player/cassette-reel.svg",
+          "format": "svg",
+          "sizeBytes": 412,
+          "width": 100,
+          "height": 100,
+          "viewBox": "0 0 100 100",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/music-player/music-notes.svg",
+          "format": "svg",
+          "sizeBytes": 775,
+          "width": 150,
+          "height": 120,
+          "viewBox": "0 0 150 120",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/music-player/retro-player-body.svg",
+          "format": "svg",
+          "sizeBytes": 1105,
+          "width": 320,
+          "height": 260,
+          "viewBox": "0 0 320 260",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/music-player/tonearm.svg",
+          "format": "svg",
+          "sizeBytes": 567,
+          "width": 80,
+          "height": 160,
+          "viewBox": "0 0 80 160",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/music-player/vinyl-disc.svg",
+          "format": "svg",
+          "sizeBytes": 956,
+          "width": 200,
+          "height": 200,
+          "viewBox": "0 0 200 200",
+          "transparent": true
+        }
+      ],
+      "puzzle": [
+        {
+          "path": "assets/interactions/puzzle/jigsaw-grid-3x3-mask.svg",
+          "format": "svg",
+          "sizeBytes": 974,
+          "width": 300,
+          "height": 300,
+          "viewBox": "0 0 300 300",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/puzzle/puzzle-frame.svg",
+          "format": "svg",
+          "sizeBytes": 466,
+          "width": 340,
+          "height": 340,
+          "viewBox": "0 0 340 340",
+          "transparent": true
+        }
+      ],
+      "starry-sky": [
+        {
+          "path": "assets/interactions/starry-sky/crescent-moon.svg",
+          "format": "svg",
+          "sizeBytes": 476,
+          "width": 150,
+          "height": 150,
+          "viewBox": "0 0 150 150",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/starry-sky/soft-cloud-blush.svg",
+          "format": "svg",
+          "sizeBytes": 389,
+          "width": 220,
+          "height": 110,
+          "viewBox": "0 0 220 110",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/starry-sky/wish-star-active.svg",
+          "format": "svg",
+          "sizeBytes": 448,
+          "width": 80,
+          "height": 80,
+          "viewBox": "0 0 80 80",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/starry-sky/wish-star-idle.svg",
+          "format": "svg",
+          "sizeBytes": 282,
+          "width": 80,
+          "height": 80,
+          "viewBox": "0 0 80 80",
+          "transparent": true
+        }
+      ],
+      "surprise-box": [
+        {
+          "path": "assets/interactions/surprise-box/box-base.svg",
+          "format": "svg",
+          "sizeBytes": 431,
+          "width": 200,
+          "height": 140,
+          "viewBox": "0 0 200 140",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/surprise-box/box-lid.svg",
+          "format": "svg",
+          "sizeBytes": 673,
+          "width": 200,
+          "height": 100,
+          "viewBox": "0 0 200 100",
+          "transparent": true
+        },
+        {
+          "path": "assets/interactions/surprise-box/burst-hearts-stars.svg",
+          "format": "svg",
+          "sizeBytes": 1042,
+          "width": 200,
+          "height": 130,
+          "viewBox": "0 0 200 130",
+          "transparent": true
+        }
+      ]
+    },
+    "icons": [
+      {
+        "path": "assets/icons/arrow-left.svg",
+        "format": "svg",
+        "sizeBytes": 194,
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24",
+        "transparent": true
+      },
+      {
+        "path": "assets/icons/arrow-right.svg",
+        "format": "svg",
+        "sizeBytes": 195,
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24",
+        "transparent": true
+      },
+      {
+        "path": "assets/icons/close.svg",
+        "format": "svg",
+        "sizeBytes": 265,
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24",
+        "transparent": true
+      },
+      {
+        "path": "assets/icons/gift.svg",
+        "format": "svg",
+        "sizeBytes": 560,
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24",
+        "transparent": true
+      },
+      {
+        "path": "assets/icons/heart.svg",
+        "format": "svg",
+        "sizeBytes": 415,
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24",
+        "transparent": true
+      },
+      {
+        "path": "assets/icons/lock.svg",
+        "format": "svg",
+        "sizeBytes": 404,
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24",
+        "transparent": true
+      },
+      {
+        "path": "assets/icons/mail.svg",
+        "format": "svg",
+        "sizeBytes": 408,
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24",
+        "transparent": true
+      },
+      {
+        "path": "assets/icons/music-note.svg",
+        "format": "svg",
+        "sizeBytes": 373,
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24",
+        "transparent": true
+      },
+      {
+        "path": "assets/icons/pause.svg",
+        "format": "svg",
+        "sizeBytes": 292,
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24",
+        "transparent": true
+      },
+      {
+        "path": "assets/icons/play.svg",
+        "format": "svg",
+        "sizeBytes": 257,
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24",
+        "transparent": true
+      },
+      {
+        "path": "assets/icons/snowflake.svg",
+        "format": "svg",
+        "sizeBytes": 414,
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24",
+        "transparent": true
+      },
+      {
+        "path": "assets/icons/sparkles.svg",
+        "format": "svg",
+        "sizeBytes": 354,
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24",
+        "transparent": true
+      },
+      {
+        "path": "assets/icons/star.svg",
+        "format": "svg",
+        "sizeBytes": 270,
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24",
+        "transparent": true
+      },
+      {
+        "path": "assets/icons/unlock.svg",
+        "format": "svg",
+        "sizeBytes": 404,
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24",
+        "transparent": true
+      },
+      {
+        "path": "assets/icons/volume-off.svg",
+        "format": "svg",
+        "sizeBytes": 349,
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24",
+        "transparent": true
+      },
+      {
+        "path": "assets/icons/volume-on.svg",
+        "format": "svg",
+        "sizeBytes": 378,
+        "width": 24,
+        "height": 24,
+        "viewBox": "0 0 24 24",
+        "transparent": true
+      }
+    ],
+    "music": [
+      {
+        "path": "assets/music/README.md",
+        "format": "md",
+        "sizeBytes": 517
+      },
+      {
+        "path": "assets/music/playlist.json",
+        "format": "json",
+        "sizeBytes": 7209
+      }
+    ],
+    "references": [
+      {
+        "path": "design/references/master-style-ref.webp",
+        "format": "webp",
+        "sizeBytes": 47848,
+        "width": 1376,
+        "height": 768,
+        "transparent": false,
+        "mode": "RGB"
+      }
+    ]
+  },
+  "pending": {
+    "reason": "Image generation API quota exhausted (HTTP 429 RESOURCE_EXHAUSTED, ~5h reset window) after generating hero desktop/mobile, master style reference, and 6 companion characters.",
+    "promptsDocument": "design/PENDING_PROMPTS.md",
+    "referenceImages": [
+      "design/references/master-style-ref.webp",
+      "assets/hero/hero-desktop.webp"
+    ],
+    "characters": [
+      "assets/characters/hk-holding-star.webp",
+      "assets/characters/hk-celebrating-confetti.webp",
+      "assets/characters/hk-drinking-cocoa.webp",
+      "assets/characters/hk-christmas-outfit.webp"
+    ],
+    "days": [
+      "assets/days/day-01.webp",
+      "assets/days/day-02.webp",
+      "assets/days/day-03.webp",
+      "assets/days/day-04.webp",
+      "assets/days/day-05.webp",
+      "assets/days/day-06.webp",
+      "assets/days/day-07.webp",
+      "assets/days/day-08.webp",
+      "assets/days/day-09.webp",
+      "assets/days/day-10.webp",
+      "assets/days/day-11.webp",
+      "assets/days/day-12.webp",
+      "assets/days/day-13.webp",
+      "assets/days/day-14.webp",
+      "assets/days/day-15.webp",
+      "assets/days/day-16.webp",
+      "assets/days/day-17.webp",
+      "assets/days/day-18.webp",
+      "assets/days/day-19.webp",
+      "assets/days/day-20.webp",
+      "assets/days/day-21.webp",
+      "assets/days/day-22.webp",
+      "assets/days/day-23.webp",
+      "assets/days/day-24.webp"
+    ],
+    "interactions": [
+      "assets/interactions/puzzle/puzzle-art-hk-winter.webp"
+    ]
+  }
+}

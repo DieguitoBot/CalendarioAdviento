@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 190" fill="none">
+  <g stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M24 168 C48 134 152 134 176 168 Z" fill="#FFE5EF" stroke="#651B40" stroke-width="4"/>
+    <path d="M62 146 Q56 114 52 94 M100 142 V72 M138 146 Q144 114 148 94" stroke="#651B40" stroke-width="4"/>
+    <!-- Left blossom -->
+    <circle cx="52" cy="84" r="18" fill="#FFD9E8" stroke="#651B40" stroke-width="3.4"/>
+    <circle cx="52" cy="84" r="7" fill="#F1255E"/>
+    <!-- Center rose -->
+    <circle cx="100" cy="60" r="24" fill="#F43EB5" stroke="#651B40" stroke-width="3.8"/>
+    <circle cx="100" cy="60" r="10" fill="#FFF9FC" stroke="#651B40" stroke-width="2.4"/>
+    <!-- Right blossom -->
+    <circle cx="148" cy="84" r="18" fill="#F0389C" stroke="#651B40" stroke-width="3.4"/>
+    <circle cx="148" cy="84" r="7" fill="#FFF9FC"/>
+
+  </g>
+</svg>

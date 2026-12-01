@@ -1,0 +1,3 @@
+export const smiles = ['No tienes que hacerlo todo hoy.', 'Ojalá hoy encuentres algo que te haga sonreír.', 'Un descanso también puede ser un bonito plan.', 'Hay pequeños días que guardan grandes alegrías.', 'Este ratito es para ti. Disfrútalo a tu manera.', 'Que hoy te acompañe algo bonito.'];
+export const qualities = ['Tu historia merece espacio para seguir creciendo.', 'No necesitas ser perfecta para merecer cariño.', 'Tu forma de ver el mundo tiene un lugar aquí.', 'Ojalá puedas mirarte con amabilidad.'];
+export const vouchers = ['una canción dedicada', 'un abrazo', 'unas flores', 'una conversación tranquila', 'un momento bonito'];

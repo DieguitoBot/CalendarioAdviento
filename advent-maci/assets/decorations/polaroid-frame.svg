@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 168" fill="none">
+  <g stroke-linecap="round" stroke-linejoin="round">
+
+    <path fill-rule="evenodd" d="M24 18 H136 A8 8 0 0 1 144 26 V142 A8 8 0 0 1 136 150 H24 A8 8 0 0 1 16 142 V26 A8 8 0 0 1 24 18 Z M30 32 V114 H130 V32 Z" fill="#FFFFFF" stroke="#651B40" stroke-width="3.6"/>
+    <rect x="30" y="32" width="100" height="82" fill="none" stroke="#651B40" stroke-width="2.4" opacity="0.45"/>
+    <!-- Tiny heart sticker in bottom right corner -->
+    <path d="M122 140 C122 140 113 134 113 128 C113 124 116 122 119 124 C120.5 124.8 121.5 126 122 127 C122.5 126 123.5 124.8 125 124 C128 122 131 124 131 128 C131 134 122 140 122 140 Z" fill="#F1255E" stroke="#651B40" stroke-width="2.2"/>
+
+  </g>
+</svg>

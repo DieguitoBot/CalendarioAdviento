@@ -1,0 +1,1 @@
+TypeScript 6.0.3: 0 source semantic errors. Local cached React definitions; temporary declarations for Vite and Lucide. This does not replace npm run build.

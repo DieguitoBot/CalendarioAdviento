@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" fill="none">
+  <g stroke-linecap="round" stroke-linejoin="round">
+
+    <rect x="4" y="4" width="292" height="292" rx="14" stroke="#651B40" stroke-width="3" opacity="0.55"/>
+    <!-- Vertical jigsaw cuts -->
+    <path d="M100 4 V40 C114 40 114 60 100 60 V140 C86 140 86 160 100 160 V240 C114 240 114 260 100 260 V296" stroke="#651B40" stroke-width="2.6" opacity="0.55"/>
+    <path d="M200 4 V40 C186 40 186 60 200 60 V140 C214 140 214 160 200 160 V240 C186 240 186 260 200 260 V296" stroke="#651B40" stroke-width="2.6" opacity="0.55"/>
+    <!-- Horizontal jigsaw cuts -->
+    <path d="M4 100 H40 C40 86 60 86 60 100 H140 C140 114 160 114 160 100 H240 C240 86 260 86 260 100 H296" stroke="#651B40" stroke-width="2.6" opacity="0.55"/>
+    <path d="M4 200 H40 C40 214 60 214 60 200 H140 C140 186 160 186 160 200 H240 C240 214 260 214 260 200 H296" stroke="#651B40" stroke-width="2.6" opacity="0.55"/>
+
+  </g>
+</svg>

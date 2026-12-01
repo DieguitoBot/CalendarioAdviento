@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 190" fill="none">
+  <g stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M24 168 C48 134 152 134 176 168 Z" fill="#FFE5EF" stroke="#651B40" stroke-width="4"/>
+    <path d="M48 148 Q42 116 38 98 M76 144 Q72 108 70 84 M100 142 V64 M124 144 Q128 108 130 84 M152 148 Q158 116 162 98" stroke="#651B40" stroke-width="3.8"/>
+    <circle cx="38" cy="92" r="15" fill="#FFF9FC" stroke="#651B40" stroke-width="3.2"/>
+    <circle cx="38" cy="92" r="5" fill="#F43EB5"/>
+    <circle cx="70" cy="76" r="19" fill="#FFD9E8" stroke="#651B40" stroke-width="3.4"/>
+    <circle cx="70" cy="76" r="7" fill="#F1255E"/>
+    <circle cx="100" cy="54" r="25" fill="#F43EB5" stroke="#651B40" stroke-width="3.8"/>
+    <circle cx="100" cy="54" r="10" fill="#FFFFFF" stroke="#651B40" stroke-width="2.4"/>
+    <circle cx="130" cy="76" r="19" fill="#F0389C" stroke="#651B40" stroke-width="3.4"/>
+    <circle cx="130" cy="76" r="7" fill="#FFF9FC"/>
+    <circle cx="162" cy="92" r="15" fill="#FFD9E8" stroke="#651B40" stroke-width="3.2"/>
+    <circle cx="162" cy="92" r="5" fill="#EA180B"/>
+    <!-- Floating hearts & sparkles -->
+    <path d="M100 22 C100 22 92 16 92 11 C92 8 95 6 97.5 7.5 C98.8 8.2 99.5 9.2 100 10.5 C100.5 9.2 101.2 8.2 102.5 7.5 C105 6 108 8 108 11 C108 16 100 22 100 22 Z" fill="#F1255E" stroke="#651B40" stroke-width="2"/>
+    <path d="M44 46 L46.5 52 L52.5 54 L46.5 56 L44 62 L41.5 56 L35.5 54 L41.5 52 Z" fill="#FFD9E8" stroke="#651B40" stroke-width="1.8"/>
+    <path d="M156 42 L158.5 48 L164.5 50 L158.5 52 L156 58 L153.5 52 L147.5 50 L153.5 48 Z" fill="#F43EB5" stroke="#651B40" stroke-width="1.8"/>
+
+  </g>
+</svg>

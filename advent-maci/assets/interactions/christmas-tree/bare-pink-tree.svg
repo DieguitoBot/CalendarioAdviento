@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 410" fill="none">
+  <g stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Cozy trunk & snow base -->
+    <ellipse cx="160" cy="378" rx="92" ry="18" fill="#FFE5EF" stroke="#651B40" stroke-width="3.6"/>
+    <rect x="140" y="330" width="40" height="50" rx="8" fill="#651B40" opacity="0.82"/>
+    <!-- Tier 3 (bottom) -->
+    <path d="M160 198 C110 250 62 302 44 334 C66 346 92 342 112 332 C130 344 150 346 160 344 C170 346 190 344 208 332 C228 342 254 346 276 334 C258 302 210 250 160 198 Z" fill="#FFD9E8" stroke="#651B40" stroke-width="4.6"/>
+    <!-- Tier 2 (middle) -->
+    <path d="M160 122 C118 170 78 214 66 244 C86 254 108 250 124 242 C140 252 152 254 160 252 C168 254 180 252 196 242 C212 250 234 254 254 244 C242 214 202 170 160 122 Z" fill="#FFE5EF" stroke="#651B40" stroke-width="4.6"/>
+    <!-- Tier 1 (top) -->
+    <path d="M160 44 C132 88 102 128 92 156 C108 166 126 162 138 156 C148 162 154 164 160 162 C166 164 172 162 182 156 C194 162 212 166 228 156 C218 128 188 88 160 44 Z" fill="#FFF9FC" stroke="#651B40" stroke-width="4.6"/>
+    <!-- Snow-kissed branch tips -->
+    <path d="M160 46 C146 68 134 86 124 100 C138 106 150 100 160 96 C170 100 182 106 196 100 C186 86 174 68 160 46 Z" fill="#FFFFFF" opacity="0.85"/>
+
+  </g>
+</svg>

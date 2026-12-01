@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <g stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Main pastel blossom -->
+    <g transform="translate(74, 72)">
+      <circle cx="0" cy="-24" r="18" fill="#FFD9E8" stroke="#651B40" stroke-width="3.4"/>
+      <circle cx="23" cy="-7" r="18" fill="#FFE5EF" stroke="#651B40" stroke-width="3.4"/>
+      <circle cx="14" cy="20" r="18" fill="#FFD9E8" stroke="#651B40" stroke-width="3.4"/>
+      <circle cx="-14" cy="20" r="18" fill="#FFE5EF" stroke="#651B40" stroke-width="3.4"/>
+      <circle cx="-23" cy="-7" r="18" fill="#FFD9E8" stroke="#651B40" stroke-width="3.4"/>
+      <circle cx="0" cy="0" r="13" fill="#F43EB5" stroke="#651B40" stroke-width="3.2"/>
+      <circle cx="-3" cy="-3" r="4" fill="#FFFFFF" opacity="0.7"/>
+    </g>
+    <!-- Loose floating petals -->
+    <path d="M126 38 C138 30 148 42 138 52 C131 59 120 52 126 38 Z" fill="#F43EB5" stroke="#651B40" stroke-width="2.8"/>
+    <path d="M124 116 C138 112 142 128 128 134 C118 138 114 124 124 116 Z" fill="#FFD9E8" stroke="#651B40" stroke-width="2.8"/>
+    <path d="M24 118 C36 114 42 128 30 136 C20 140 16 126 24 118 Z" fill="#F0389C" stroke="#651B40" stroke-width="2.8"/>
+
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+const titles = ['El comienzo de algo bonito', 'Una razón para sonreír', 'Una canción para ti', 'Un momento tranquilo', 'Flores para Maci', 'Tienes una carta', 'Un cielo para ti', 'Tu abrazo del día', 'Pide un deseo', 'Una canción que me recuerda a ti', 'Frasco de sonrisas', 'Mitad del camino', 'Un jardín para ti', 'Pequeños momentos', 'Una pequeña sorpresa', 'Una pequeña aventura', 'Cosas bonitas de ti', 'Buenas noches, Maci', 'Caja misteriosa', 'Nuestro pequeño árbol', 'Un universo de detalles', 'Pequeños vales', 'Una última espera', 'Feliz Navidad, Maci'];
+const variants = ['pink-red-bow', 'envelope-seal', 'hello-kitty', 'christmas-house', 'red-white-bow', 'stars-snow'];
+const characters = ['waving', 'hugging-heart', 'listening-music', 'sleeping-blanket', 'giving-gift', 'holding-letter'];
+export const days = titles.map((title, index) => ({ id: index + 1, title, variant: variants[index % 6], character: characters[index % 6], special: [12, 24].includes(index + 1) }));
+export type Day = typeof days[number];

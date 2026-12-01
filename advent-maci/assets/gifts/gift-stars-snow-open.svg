@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <g stroke-linecap="round" stroke-linejoin="round">
+
+    
+    <!-- Magic floating hearts/stars popping from open box -->
+    <circle cx="100" cy="78" r="34" fill="#FFE5EF" opacity="0.65"/>
+    <path d="M100 66 C100 66 88 58 88 50 C88 45 92 42 96 44 C98 45 99 47 100 49 C101 47 102 45 104 44 C108 42 112 45 112 50 C112 58 100 66 100 66 Z" fill="#F1255E" stroke="#651B40" stroke-width="2.4"/>
+    <path d="M72 44 L74.5 50 L80.5 52.5 L74.5 55 L72 61 L69.5 55 L63.5 52.5 L69.5 50 Z" fill="#F43EB5" stroke="#651B40" stroke-width="2"/>
+    <path d="M130 48 L132 53 L137 55 L132 57 L130 62 L128 57 L123 55 L128 53 Z" fill="#FFD9E8" stroke="#651B40" stroke-width="2"/>
+
+    <rect x="42" y="96" width="116" height="82" rx="14" fill="#F0389C" stroke="#651B40" stroke-width="4.5"/>
+    
+    <path d="M62 114 L64.5 120 L70.5 122 L64.5 124 L62 130 L59.5 124 L53.5 122 L59.5 120 Z" fill="#FFFFFF"/>
+    <path d="M138 118 L140.5 124 L146.5 126 L140.5 128 L138 134 L135.5 128 L129.5 126 L135.5 124 Z" fill="#FFFFFF"/>
+    <circle cx="64" cy="154" r="4" fill="#FFF9FC"/>
+    <circle cx="136" cy="152" r="4" fill="#FFF9FC"/>
+    <circle cx="76" cy="142" r="2.5" fill="#FFE5EF"/>
+    <circle cx="124" cy="140" r="2.5" fill="#FFE5EF"/>
+
+    <rect x="90" y="96" width="20" height="82" fill="#FFD9E8" stroke="#651B40" stroke-width="3.5"/>
+    <!-- Tilted open lid -->
+    <g transform="translate(108, 62) rotate(17)">
+      <rect x="-66" y="-14" width="132" height="26" rx="9" fill="#F43EB5" stroke="#651B40" stroke-width="4.5"/>
+      <rect x="-10" y="-14" width="20" height="26" fill="#FFD9E8" stroke="#651B40" stroke-width="3.2"/>
+      <path d="M-3 -14 C-22 -42 -48 -36 -42 -20 C-38 -12 -20 -12 -3 -14 Z" fill="#FFE5EF" stroke="#651B40" stroke-width="3.8"/>
+      <path d="M3 -14 C22 -42 48 -36 42 -20 C38 -12 20 -12 3 -14 Z" fill="#FFE5EF" stroke="#651B40" stroke-width="3.8"/>
+      <circle cx="0" cy="-15" r="8.5" fill="#FFD9E8" stroke="#651B40" stroke-width="3.4"/>
+      
+    </g>
+
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <g stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Open top flap -->
+    <path d="M29 88 L100 32 L171 88 Z" fill="#FFD9E8" stroke="#651B40" stroke-width="4.5"/>
+    <!-- Letter paper peeking out -->
+    <rect x="46" y="52" width="108" height="84" rx="8" fill="#FFFFFF" stroke="#651B40" stroke-width="3.8"/>
+    <path d="M100 84 C100 84 87 76 87 68 C87 63 91 60 95 62 C97.5 63 99 65 100 67 C101 65 102.5 63 105 62 C109 60 113 63 113 68 C113 76 100 84 100 84 Z" fill="#F1255E" stroke="#651B40" stroke-width="2.5"/>
+    <!-- Front pocket -->
+    <path d="M26 88 L100 138 L174 88 V164 A14 14 0 0 1 160 178 H40 A14 14 0 0 1 26 164 Z" fill="#FFE5EF" stroke="#651B40" stroke-width="4.5"/>
+
+  </g>
+</svg>

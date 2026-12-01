@@ -1,0 +1,2 @@
+import {test,expect} from '@playwright/test';
+test('producción ignora simulación en URL',async({page})=>{test.skip(!process.env.PRODUCTION_TEST,'Ejecutar con PRODUCTION_TEST=1 contra npm run preview');await page.clock.install({time:new Date('2026-11-30T17:00:00Z')});await page.goto('/?date=2026-12-24');await page.getByRole('button',{name:'Omitir animación'}).click();await expect(page.locator('.calendar-gift.locked')).toHaveCount(24);await expect(page.getByText('Herramientas de desarrollo')).toHaveCount(0);});

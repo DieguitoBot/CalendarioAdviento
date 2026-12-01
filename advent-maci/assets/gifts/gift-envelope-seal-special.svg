@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <g stroke-linecap="round" stroke-linejoin="round">
+
+    <circle cx="100" cy="112" r="78" fill="#FFE5EF" opacity="0.55"/>
+    
+    <!-- Special sparkle halo -->
+    <path d="M26 36 L29 44 L37 47 L29 50 L26 58 L23 50 L15 47 L23 44 Z" fill="#F43EB5" stroke="#651B40" stroke-width="2"/>
+    <path d="M172 30 L175 39 L184 42 L175 45 L172 54 L169 45 L160 42 L169 39 Z" fill="#F1255E" stroke="#651B40" stroke-width="2"/>
+    <path d="M178 130 L180 136 L186 138 L180 140 L178 146 L176 140 L170 138 L176 136 Z" fill="#FFD9E8" stroke="#651B40" stroke-width="1.8"/>
+    <circle cx="24" cy="136" r="4.5" fill="#FFD9E8" stroke="#651B40" stroke-width="1.8"/>
+    <path d="M100 18 C100 18 91 12 91 7 C91 4 94 2 97 3.5 C98.5 4.2 99.4 5.2 100 6.5 C100.6 5.2 101.5 4.2 103 3.5 C106 2 109 4 109 7 C109 12 100 18 100 18 Z" fill="#F1255E" stroke="#651B40" stroke-width="1.8"/>
+
+    <rect x="26" y="62" width="148" height="104" rx="14" fill="#FFF9FC" stroke="#651B40" stroke-width="4.5"/>
+    <path d="M32 160 L84 114 M168 160 L116 114" stroke="#651B40" stroke-width="3" opacity="0.35"/>
+    <path d="M29 68 L100 124 L171 68" fill="#FFD9E8" stroke="#651B40" stroke-width="4.5"/>
+    <circle cx="100" cy="118" r="19" fill="#F11737" stroke="#651B40" stroke-width="3.6"/>
+    <path d="M100 129 C100 129 89 122 89 115 C89 111 92 108.5 96 110 C98 110.8 99.2 112 100 113.5 C100.8 112 102 110.8 104 110 C108 108.5 111 111 111 115 C111 122 100 129 100 129 Z" fill="#FFFFFF" stroke="#651B40" stroke-width="2.4"/>
+
+  </g>
+</svg>

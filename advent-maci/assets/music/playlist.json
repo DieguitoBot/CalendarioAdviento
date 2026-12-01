@@ -1,0 +1,182 @@
+{
+  "project": "24 Days with Maci",
+  "licenseNote": "Metadata only. No copyrighted audio files are hosted or redistributed. All links point to official streaming pages.",
+  "tracks": [
+    {
+      "id": "track-01",
+      "title": "Love To Keep Me Warm",
+      "artist": "Laufey & dodie",
+      "category": "cozy-christmas",
+      "mood": "Calidez invernal, chimenea y ternura navideña",
+      "suggestedDays": [1, 4, 22],
+      "spotifyTrackId": "1RhrPW9KMZlxqGxO9jIHzM",
+      "officialUrl": "https://open.spotify.com/track/1RhrPW9KMZlxqGxO9jIHzM",
+      "embedUrl": "https://open.spotify.com/embed/track/1RhrPW9KMZlxqGxO9jIHzM"
+    },
+    {
+      "id": "track-02",
+      "title": "From The Start",
+      "artist": "Laufey",
+      "category": "romantic-jazz",
+      "mood": "Dulce, alegre y tiernamente coqueta",
+      "suggestedDays": [2, 12],
+      "spotifyTrackId": "43iIQbw5hx986dUEZbr3eN",
+      "officialUrl": "https://open.spotify.com/track/43iIQbw5hx986dUEZbr3eN",
+      "embedUrl": "https://open.spotify.com/embed/track/43iIQbw5hx986dUEZbr3eN"
+    },
+    {
+      "id": "track-03",
+      "title": "seasons",
+      "artist": "wave to earth",
+      "category": "indie-lofi",
+      "mood": "Nostalgia suave, calma invernal y cariño sincero",
+      "suggestedDays": [3, 15],
+      "spotifyTrackId": "3pKkcogcwtktLaeZxWwJQC",
+      "officialUrl": "https://open.spotify.com/track/3pKkcogcwtktLaeZxWwJQC",
+      "embedUrl": "https://open.spotify.com/embed/track/3pKkcogcwtktLaeZxWwJQC"
+    },
+    {
+      "id": "track-04",
+      "title": "love.",
+      "artist": "wave to earth",
+      "category": "dreamy-indie",
+      "mood": "Intimidad tranquila para leer una carta bajo una manta",
+      "suggestedDays": [6, 17],
+      "spotifyTrackId": "3r8RTEY5WZIAiyO18H1xHN",
+      "officialUrl": "https://open.spotify.com/track/3r8RTEY5WZIAiyO18H1xHN",
+      "embedUrl": "https://open.spotify.com/embed/track/3r8RTEY5WZIAiyO18H1xHN"
+    },
+    {
+      "id": "track-05",
+      "title": "Glue Song",
+      "artist": "beabadoobee",
+      "category": "acoustic-indie",
+      "mood": "Ternura dulce, kawaii y luminosa",
+      "suggestedDays": [5, 13],
+      "spotifyTrackId": "3iBgrkexCzVuPy4O9vx7Mf",
+      "officialUrl": "https://open.spotify.com/track/3iBgrkexCzVuPy4O9vx7Mf",
+      "embedUrl": "https://open.spotify.com/embed/track/3iBgrkexCzVuPy4O9vx7Mf"
+    },
+    {
+      "id": "track-06",
+      "title": "Bags",
+      "artist": "Clairo",
+      "category": "bedroom-indie",
+      "mood": "Cercanía sincera y tardes lentas con auriculares",
+      "suggestedDays": [10, 14],
+      "spotifyTrackId": "6UFivO2zkkPKPoG0rIBZ6s",
+      "officialUrl": "https://open.spotify.com/track/6UFivO2zkkPKPoG0rIBZ6s",
+      "embedUrl": "https://open.spotify.com/embed/track/6UFivO2zkkPKPoG0rIBZ6s"
+    },
+    {
+      "id": "track-07",
+      "title": "Only in My Dreams",
+      "artist": "The Marías",
+      "category": "dream-pop",
+      "mood": "Ensoñación rosada bajo constelaciones",
+      "suggestedDays": [7, 21],
+      "spotifyTrackId": "0Njh8yOqamWw0Uldp73p8u",
+      "officialUrl": "https://open.spotify.com/track/0Njh8yOqamWw0Uldp73p8u",
+      "embedUrl": "https://open.spotify.com/embed/track/0Njh8yOqamWw0Uldp73p8u"
+    },
+    {
+      "id": "track-08",
+      "title": "No One Noticed",
+      "artist": "The Marías",
+      "category": "dream-pop",
+      "mood": "Noche serena junto a la ventana iluminada por la luna",
+      "suggestedDays": [18],
+      "spotifyTrackId": "3039C2vB1o74m9U6lY1Jm6",
+      "officialUrl": "https://open.spotify.com/track/3039C2vB1o74m9U6lY1Jm6",
+      "embedUrl": "https://open.spotify.com/embed/track/3039C2vB1o74m9U6lY1Jm6"
+    },
+    {
+      "id": "track-09",
+      "title": "Nothing",
+      "artist": "Bruno Major",
+      "category": "acoustic-soul",
+      "mood": "Complicidad acogedora y descanso sin prisa",
+      "suggestedDays": [8, 11],
+      "spotifyTrackId": "1lORkxEMmsCZqhoxcmk3A3",
+      "officialUrl": "https://open.spotify.com/track/1lORkxEMmsCZqhoxcmk3A3",
+      "embedUrl": "https://open.spotify.com/embed/track/1lORkxEMmsCZqhoxcmk3A3"
+    },
+    {
+      "id": "track-10",
+      "title": "Easily",
+      "artist": "Bruno Major",
+      "category": "warm-ballad",
+      "mood": "Elegancia serena y cariño honesto",
+      "suggestedDays": [19],
+      "spotifyTrackId": "2f6yNaLnjPZ064B0v5r3yR",
+      "officialUrl": "https://open.spotify.com/track/2f6yNaLnjPZ064B0v5r3yR",
+      "embedUrl": "https://open.spotify.com/embed/track/2f6yNaLnjPZ064B0v5r3yR"
+    },
+    {
+      "id": "track-11",
+      "title": "Best Part (feat. H.E.R.)",
+      "artist": "Daniel Caesar",
+      "category": "romantic-rnb",
+      "mood": "Gratitud emotiva y cierre inolvidable",
+      "suggestedDays": [24],
+      "spotifyTrackId": "1RMJOxR6GRPsBHL8qeC2ux",
+      "officialUrl": "https://open.spotify.com/track/1RMJOxR6GRPsBHL8qeC2ux",
+      "embedUrl": "https://open.spotify.com/embed/track/1RMJOxR6GRPsBHL8qeC2ux"
+    },
+    {
+      "id": "track-12",
+      "title": "Christmas Time Is Here",
+      "artist": "Vince Guaraldi Trio",
+      "category": "holiday-piano-jazz",
+      "mood": "Nieve cayendo suavemente en una tarde acogedora",
+      "suggestedDays": [16, 20],
+      "spotifyTrackId": "3CWq0pAKKTWb0K4yiglDc4",
+      "officialUrl": "https://open.spotify.com/track/3CWq0pAKKTWb0K4yiglDc4",
+      "embedUrl": "https://open.spotify.com/embed/track/3CWq0pAKKTWb0K4yiglDc4"
+    },
+    {
+      "id": "track-13",
+      "title": "Have Yourself a Merry Little Christmas",
+      "artist": "Phoebe Bridgers",
+      "category": "cozy-christmas",
+      "mood": "Víspera íntima, cálida y llena de expectativa",
+      "suggestedDays": [23],
+      "spotifyTrackId": "40w4pJ9xs976yVdfS9q7vL",
+      "officialUrl": "https://open.spotify.com/track/40w4pJ9xs976yVdfS9q7vL",
+      "embedUrl": "https://open.spotify.com/embed/track/40w4pJ9xs976yVdfS9q7vL"
+    },
+    {
+      "id": "track-14",
+      "title": "Peace",
+      "artist": "Norah Jones",
+      "category": "calm-piano",
+      "mood": "Calma absoluta y pausa reconfortante",
+      "suggestedDays": [8, 18],
+      "spotifyTrackId": "17wcvuT5xmajd0efDL2bRD",
+      "officialUrl": "https://open.spotify.com/track/17wcvuT5xmajd0efDL2bRD",
+      "embedUrl": "https://open.spotify.com/embed/track/17wcvuT5xmajd0efDL2bRD"
+    },
+    {
+      "id": "track-15",
+      "title": "River Flows in You",
+      "artist": "Yiruma",
+      "category": "piano-instrumental",
+      "mood": "Piano delicado y mágico para pedir deseos",
+      "suggestedDays": [9, 17],
+      "spotifyTrackId": "2uGNaqG1R6p0C5i2N54N3n",
+      "officialUrl": "https://open.spotify.com/track/2uGNaqG1R6p0C5i2N54N3n",
+      "embedUrl": "https://open.spotify.com/embed/track/2uGNaqG1R6p0C5i2N54N3n"
+    },
+    {
+      "id": "track-16",
+      "title": "Merry Christmas Mr. Lawrence",
+      "artist": "Ryuichi Sakamoto",
+      "category": "piano-instrumental",
+      "mood": "Piano invernal cinematográfico, profundo y luminoso",
+      "suggestedDays": [23, 24],
+      "spotifyTrackId": "5cQ3N9j7nUeZ7E0W33496S",
+      "officialUrl": "https://open.spotify.com/track/5cQ3N9j7nUeZ7E0W33496S",
+      "embedUrl": "https://open.spotify.com/embed/track/5cQ3N9j7nUeZ7E0W33496S"
+    }
+  ]
+}

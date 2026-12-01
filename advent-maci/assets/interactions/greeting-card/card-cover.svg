@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" fill="none">
+  <g stroke-linecap="round" stroke-linejoin="round">
+
+    <rect x="20" y="16" width="200" height="268" rx="18" fill="#FFE5EF" stroke="#651B40" stroke-width="4.5"/>
+    <rect x="34" y="30" width="172" height="240" rx="12" fill="#FFF9FC" stroke="#F0389C" stroke-width="2.5" stroke-dasharray="7 6"/>
+    <!-- Central heart & bow emblem -->
+    <path d="M120 176 C120 176 74 146 74 114 C74 96 88 86 104 90 C112 92 117 98 120 105 C123 98 128 92 136 90 C152 86 166 96 166 114 C166 146 120 176 120 176 Z" fill="#FFD9E8" stroke="#651B40" stroke-width="4"/>
+    <path d="M117 82 C98 62 78 68 84 82 C88 90 102 88 117 84 Z" fill="#EA180B" stroke="#651B40" stroke-width="3.4"/>
+    <path d="M123 82 C142 62 162 68 156 82 C152 90 138 88 123 84 Z" fill="#EA180B" stroke="#651B40" stroke-width="3.4"/>
+    <circle cx="120" cy="83" r="8" fill="#F11737" stroke="#651B40" stroke-width="3"/>
+
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <g stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M80 26 C63 26 51 38 51 54 C51 63 55 70 61 75 C44 76 30 82 30 92 C30 100 40 103 54 100 L56 116 L46 136 C43 142 53 148 61 142 L74 124 L86 124 L99 142 C107 148 117 142 114 136 L104 116 L106 100 C120 103 130 100 130 92 C130 82 116 76 99 75 C105 70 109 63 109 54 C109 38 97 26 80 26 Z" fill="#FFD9E8" stroke="#651B40" stroke-width="4.2"/>
+    <!-- Icing waves on wrists & ankles -->
+    <path d="M38 89 Q43 96 48 89" stroke="#FFFFFF" stroke-width="3.5"/>
+    <path d="M112 89 Q117 96 122 89" stroke="#FFFFFF" stroke-width="3.5"/>
+    <!-- Cute face -->
+    <circle cx="70" cy="52" r="3.6" fill="#651B40"/>
+    <circle cx="90" cy="52" r="3.6" fill="#651B40"/>
+    <ellipse cx="63" cy="58" rx="4.5" ry="2.6" fill="#F43EB5" opacity="0.5"/>
+    <ellipse cx="97" cy="58" rx="4.5" ry="2.6" fill="#F43EB5" opacity="0.5"/>
+    <path d="M73 61 Q80 67 87 61" stroke="#651B40" stroke-width="3"/>
+    <!-- Bow tie -->
+    <path d="M77 77 C68 70 62 74 64 81 C66 86 73 84 77 80 Z" fill="#EA180B" stroke="#651B40" stroke-width="2.5"/>
+    <path d="M83 77 C92 70 98 74 96 81 C94 86 87 84 83 80 Z" fill="#EA180B" stroke="#651B40" stroke-width="2.5"/>
+    <circle cx="80" cy="79" r="3.5" fill="#F11737" stroke="#651B40" stroke-width="2.2"/>
+    <!-- Icing buttons -->
+    <circle cx="80" cy="96" r="5" fill="#F1255E" stroke="#651B40" stroke-width="2.4"/>
+    <circle cx="80" cy="112" r="5" fill="#FFFFFF" stroke="#651B40" stroke-width="2.4"/>
+
+  </g>
+</svg>
