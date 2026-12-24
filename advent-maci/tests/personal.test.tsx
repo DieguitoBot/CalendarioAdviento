@@ -18,11 +18,12 @@ const baseline = () => JSON.parse(readFileSync('src/content/personal.json', 'utf
 beforeEach(() => { fixture.day = baseline().days['24']; stopPlayback(); });
 
 describe('Configuración del propietario', () => {
-  it('define los 24 días sin publicar archivos personales', () => {
+  it('define los 24 días y las seis fotos autorizadas del último regalo', () => {
     const config = baseline();
     expect(validatePersonal(config)).toEqual([]);
     expect(Object.keys(config.days)).toHaveLength(24);
-    expect([...personalReferences(config)]).toEqual([]);
+    expect([...personalReferences(config)]).toHaveLength(6);
+    expect(config.days['24'].media.every(item => item.type === 'photo' && item.approvedForPublication)).toBe(true);
   });
   it('admite varios medios, mensajes, canciones y una carta en el mismo día', () => {
     const config = baseline();
@@ -49,6 +50,15 @@ describe('Configuración del propietario', () => {
       expect(validPersonalPath(path, 'photo')).toBe(false);
     }
   });
+  it('solo permite giros de cuarto de vuelta en fotografías', () => {
+    const config = baseline();
+    config.days['24'].media[0].rotation = 45;
+    expect(validatePersonal(config).join(' ')).toContain('rotation');
+    config.days['24'].media[0].rotation = 90;
+    expect(validatePersonal(config)).toEqual([]);
+    config.days['24'].media[0].type = 'video';
+    expect(validatePersonal(config).join(' ')).toContain('rotation');
+  });
   it('rechaza canciones ejecutables e identificadores duplicados', () => {
     const config = baseline();
     config.days['1'].songs = [{ id: 'x', title: 'Tema', artist: 'Artista', url: 'javascript:alert(1)' }];
@@ -72,6 +82,7 @@ describe('Configuración del propietario', () => {
 
 describe('Presentación personal reutilizable', () => {
   it('prepara una Polaroid ilustrada del día 24 sin inventar fotos', () => {
+    fixture.day!.media = [];
     const html = renderToStaticMarkup(<PersonalContent day={24} />);
     expect(html).toContain('personal-polaroid');
     expect(html).toContain('Ilustración del calendario');

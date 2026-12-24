@@ -32,6 +32,7 @@ export function validatePersonal(config) {
       if (item.approvedForPublication !== true) errors.push(`${prefix}, ${item.id}: falta autorización de publicación (approvedForPublication: true).`);
       if (typeof item.title !== 'string' || !item.title.trim()) errors.push(`${prefix}, ${item.id}: falta title.`);
       if (item.type === 'photo' && (typeof item.alt !== 'string' || !item.alt.trim())) errors.push(`${prefix}, ${item.id}: falta alt para la fotografía.`);
+      if (item.rotation !== undefined && (item.type !== 'photo' || ![90, 180, 270].includes(item.rotation))) errors.push(`${prefix}, ${item.id}: rotation debe ser 90, 180 o 270 y solo se admite en fotos.`);
       for (const field of ['caption', 'transcript']) if (item[field] !== undefined && typeof item[field] !== 'string') errors.push(`${prefix}, ${item.id}: ${field} debe ser texto.`);
       if (item.poster && !validPersonalPath(item.poster, 'photo')) errors.push(`${prefix}: poster inválido.`);
       if (item.captions && !validPersonalPath(item.captions, 'captions')) errors.push(`${prefix}: subtítulos inválidos.`);

@@ -52,3 +52,17 @@ Se añadió el workflow `.github/workflows/pages.yml` en la raíz del repositori
 La ejecución de Actions del commit `63bd6411af29352e5e20359732357e5103667605` superó instalación, auditoría, pruebas unitarias, compilación, las 21 pruebas de navegador y despliegue en Pages. Se corrigió el ciclo de foco del modal detectado en la primera ejecución. Esto resuelve la limitación de ejecución local para esa versión; las capturas se generan como artefactos remotos, sin que se afirme una inspección visual manual local.
 
 La extensión multimedia añade configuración de 24 días, validación de rutas y autorizaciones, reproductores sin autoplay, coordinación de audio, galería Polaroid y pruebas adicionales. No cambia las claves de LocalStorage. Su estado posterior se consulta en el workflow del commit correspondiente. No se añadieron fotos, videos, audios o cartas personales reales.
+
+## Álbum de Navidad · 24 de diciembre de 2026
+
+Validación local de la nueva versión con las dependencias reales y Chromium. Estos resultados actualizan las restricciones históricas descritas arriba:
+
+- Se incorporaron las seis fotos proporcionadas por el propietario, con sus bytes originales intactos (750 682 bytes en total). La selfie se orienta visualmente con CSS, sin modificar el archivo.
+- `npm run validate:personal`, `npm run audit:assets` y `npm run build`: correctos. Las 130 ilustraciones originales siguen intactas; las 29 ilustraciones opcionales pendientes siguen usando sus alternativas existentes.
+- `npm test`: **30 pruebas superadas**.
+- `PRODUCTION_TEST=1 npm run test:e2e`: **30 pruebas superadas** contra el sitio compilado.
+- Inspección visual de las capturas del álbum en móvil y escritorio y de la selfie corregida. Sin desbordamiento a 360, 390, 768 y 1440 px; fotos completas con `object-fit: contain`.
+- Comprobadas las seis fotos, navegación circular, miniaturas, teclado, cambios rápidos, deslizamiento horizontal, desplazamiento vertical, recuperación ante un archivo que falla, movimiento reducido, Escape y restitución del foco, así como la descarga de la tarjeta.
+- El lockfile queda versionado. Los originales de `Fotos/` y las capturas generadas permanecen locales; las seis copias publicadas se declaran individualmente en `personal.json`.
+
+Las capturas se regeneran con Playwright y se conservan en el artefacto de Actions. La comprobación local utiliza Chromium con tamaños móviles; no equivale a probar un teléfono físico o Safari.

@@ -5,6 +5,7 @@ export type PersonalMedia = {
   title: string;
   alt?: string;
   caption?: string;
+  rotation?: 90 | 180 | 270;
   poster?: string;
   captions?: string;
   transcript?: string;

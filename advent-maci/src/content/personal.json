@@ -189,10 +189,66 @@
       "title": null,
       "showOriginalExperience": true,
       "messages": [],
-      "media": [],
+      "media": [
+        {
+          "id": "navidad-luces-de-navidad",
+          "type": "photo",
+          "src": "personal/photos/navidad-luces-de-navidad.jpeg",
+          "title": "Una noche para guardar",
+          "alt": "Dos personas junto a un árbol de Navidad iluminado de azul.",
+          "caption": "Entre tantas luces, qué bonito compartir este momento contigo.",
+          "approvedForPublication": true
+        },
+        {
+          "id": "navidad-un-helado-contigo",
+          "type": "photo",
+          "src": "personal/photos/navidad-un-helado-contigo.jpeg",
+          "title": "La felicidad en cosas pequeñas",
+          "alt": "Dos manos sostienen dos conos de helado durante un paseo.",
+          "caption": "A veces, un helado y tu compañía son todo el plan que hace falta.",
+          "approvedForPublication": true
+        },
+        {
+          "id": "navidad-instantes-cotidianos",
+          "type": "photo",
+          "src": "personal/photos/navidad-instantes-cotidianos.jpeg",
+          "title": "Lo bonito de cualquier día",
+          "alt": "Una persona con lentes sonríe y hace el signo de la paz en una cocina.",
+          "caption": "También guardo esos ratitos sencillos que, contigo, se vuelven especiales.",
+          "approvedForPublication": true
+        },
+        {
+          "id": "navidad-pequenas-aventuras",
+          "type": "photo",
+          "src": "personal/photos/navidad-pequenas-aventuras.jpeg",
+          "title": "Tu sonrisa, en cada aventura",
+          "alt": "Una persona posa junto a dos cosplayers bajo unos arcos iluminados de rojo.",
+          "caption": "Ojalá nunca nos falten motivos para salir, descubrir y sonreír.",
+          "approvedForPublication": true
+        },
+        {
+          "id": "navidad-paseo-navideno",
+          "type": "photo",
+          "src": "personal/photos/navidad-paseo-navideno.jpeg",
+          "title": "Diciembre tiene tu sonrisa",
+          "alt": "Una persona sonríe junto a un automóvil decorado de Navidad en una calle de noche.",
+          "caption": "De todos los detalles de diciembre, tu sonrisa es de mis favoritos.",
+          "approvedForPublication": true
+        },
+        {
+          "id": "navidad-una-selfie-juntos",
+          "type": "photo",
+          "src": "personal/photos/navidad-una-selfie-juntos.jpeg",
+          "title": "Qué bonito coincidir contigo",
+          "alt": "Selfie de dos personas con luces y adornos navideños de fondo.",
+          "caption": "Y si pudiera pedir algo más, sería seguir sumando recuerdos contigo.",
+          "approvedForPublication": true,
+          "rotation": 90
+        }
+      ],
       "songs": [],
       "letter": null,
-      "galleryTitle": "Pequeños momentos para guardar"
+      "galleryTitle": "Qué bonito coincidir contigo"
     }
   }
 }

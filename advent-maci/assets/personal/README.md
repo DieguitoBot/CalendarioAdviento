@@ -1,6 +1,6 @@
 # Recursos personales del propietario
 
-Carpetas disponibles: `photos/`, `videos/`, `audio/` y `letters/`. No contienen archivos personales reales.
+Carpetas disponibles: `photos/`, `videos/`, `audio/` y `letters/`. La carpeta `photos/` incluye las seis fotografías del álbum del día 24, publicadas por indicación del propietario. Las demás carpetas están disponibles para nuevos detalles.
 
 Declara cada recurso en `src/content/personal.json`. Solo añade archivos autorizados para su publicación; `approvedForPublication: true` es una declaración del propietario. La compilación rechaza archivos faltantes, recursos no autorizados y archivos personales sin referencia.
 

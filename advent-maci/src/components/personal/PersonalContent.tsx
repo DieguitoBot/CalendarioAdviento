@@ -4,6 +4,7 @@ import { personalAsset, personalDay, personalLetter } from '../../services/perso
 import { asset } from '../../services/assets';
 import { claimPlayback, releasePlayback, stopPlayback } from '../../services/playback';
 import type { PersonalMedia } from '../../content/personalTypes';
+import ChristmasGallery from './ChristmasGallery';
 
 function Photo({ item, index }: { item: PersonalMedia; index: number }) {
   const [failed, setFailed] = useState(false);
@@ -75,7 +76,7 @@ export default function PersonalContent({ day, includeLetter = true }: { day: nu
   return (
     <section className={`personal-content personal-day-${day}`} aria-label="Detalles personales de este día">
       {content.messages.map((message, index) => <p className="personal-message" key={index}>{message}</p>)}
-      {showGallery && <section className="personal-gallery" aria-label="Galería de recuerdos">
+      {day === 24 && photos.length > 0 ? <ChristmasGallery photos={photos} title={content.galleryTitle} /> : showGallery && <section className="personal-gallery" aria-label="Galería de recuerdos">
         <div className="personal-gallery-heading">
           <img src={asset('characters/hk-holding-letter.webp')} alt="Hello Kitty acompañando tus recuerdos" loading="lazy" />
           <div><Heart size={19} /><h3>{content.galleryTitle || 'Pequeños momentos para guardar'}</h3></div>

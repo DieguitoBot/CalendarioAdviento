@@ -43,7 +43,9 @@ assets/personal/
 
 En `src`, escribe la ruta **sin** `assets/`, por ejemplo `personal/photos/navidad-01.webp`. Usa nombres sin espacios ni acentos: letras, números, guiones y guiones bajos. Las rutas distinguen mayúsculas y minúsculas. Se admiten subcarpetas. No se admiten URLs externas como archivos multimedia ni rutas con `..`.
 
-No hay archivos personales reales incluidos. El día 24 tiene ya su galería, marcos Polaroid, cintas, revelación suave y acompañante de Hello Kitty; mientras no añadas fotos muestra una ilustración identificada como tal. Al añadir fotografías, esas mismas Polaroids pasan a mostrarlas automáticamente.
+El día 24 contiene seis fotografías autorizadas por el propietario. Su álbum muestra cada foto completa en un marco horizontal, con dedicatoria, miniaturas, flechas, controles de teclado (←, →, Inicio y Fin) y deslizamiento táctil. No avanza automáticamente. La revelación y las transiciones respetan el movimiento reducido y el control de animaciones del calendario. Si retiras todas las fotos, vuelve a mostrar una Polaroid ilustrada identificada como tal.
+
+Para corregir una foto que viene de lado en el álbum, añade `"rotation": 90`, `180` o `270` al recurso. El giro es visual y en sentido horario; el archivo original se conserva sin cambios.
 
 ## Ejemplo: dos fotos en el día 24
 

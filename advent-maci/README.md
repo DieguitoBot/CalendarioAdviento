@@ -111,6 +111,6 @@ Para una revisión de lógica sin Vitest, `node scripts/check-offline.cjs` utili
 
 ## Fotos, videos, audio y cartas de cualquier día
 
-La nueva configuración central es [`src/content/personal.json`](./src/content/personal.json). La [guía detallada de personalización](./PERSONALIZATION.md) explica cómo añadir, reemplazar y retirar recursos, autorizar su publicación y actualizar el regalo durante diciembre sin borrar el progreso. Incluye la galería Polaroid del día 24 y alternativas para contenido que necesite privacidad real.
+La nueva configuración central es [`src/content/personal.json`](./src/content/personal.json). La [guía detallada de personalización](./PERSONALIZATION.md) explica cómo añadir, reemplazar y retirar recursos, autorizar su publicación y actualizar el regalo durante diciembre sin borrar el progreso. Incluye el álbum del día 24 con seis fotos, dedicatorias, navegación táctil y por teclado y alternativas para contenido que necesite privacidad real.
 
 La edición se realiza exclusivamente desde una cuenta con permiso de escritura en GitHub; la página para visitantes no contiene un administrador ni controles de subida.

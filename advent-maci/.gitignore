@@ -2,6 +2,7 @@ node_modules/
 dist/
 test-results/
 playwright-report/
+screenshots/*.png
 *.tsbuildinfo
 
 # Los archivos personales se añaden deliberadamente, tras autorizar su publicación.
