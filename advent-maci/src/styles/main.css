@@ -2358,3 +2358,39 @@ footer .text-button {
   .memory-slide, .memory-arrow, .memory-thumbnail { transition: none; }
   .memory-arrow:hover, .memory-thumbnail:hover, .memory-arrow:active, .memory-thumbnail:active { transform: none; }
 }
+
+/* Un escenario propio para el regalo final. */
+.modal:has(.maci-world) { background:#fff8f1; border-color:#d9b890; }
+.maci-world { position:relative; isolation:isolate; padding:18px 8px; overflow:hidden; background:radial-gradient(ellipse at 50% 15%,#ffe1df99,transparent 65%); }
+.maci-stars { position:absolute; inset:0; z-index:-1; pointer-events:none; overflow:hidden; }
+.maci-stars span { position:absolute; bottom:-30px; color:#bf8c54; font-size:24px; animation:maci-drift 8s linear infinite; }
+@keyframes maci-drift { 0%{transform:translateY(0) rotate(-12deg);opacity:0} 15%,70%{opacity:.6} 100%{transform:translateY(-1000px) rotate(30deg);opacity:0} }
+.maci-invitation { padding:20px 0 35px; }
+.maci-portrait { width: min(260px,75%); aspect-ratio:3/4; margin:35px auto; padding:9px; border:1px solid #bb8c56; border-radius:140px 140px 15px 15px; position:relative; background:#fff9ee; box-shadow:0 12px 45px #842e3c20; animation:maci-arrive 800ms var(--ease-out) both; }
+.maci-portrait img { width:100%; height:100%; object-fit:cover; border-radius:130px 130px 8px 8px; }
+.maci-seal { position:absolute; bottom:-18px; left:calc(50% - 20px); width:40px; height:40px; color:#a93651; animation:maci-heart 2.4s ease-in-out infinite; }
+@keyframes maci-heart { 0%,100%{transform:scale(1)} 40%{transform:scale(1.12)} 55%{transform:scale(1)} 70%{transform:scale(1.08)} }
+.maci-invitation h3,.maci-heading h3 { font:italic 600 clamp(1.8rem,5vw,2.8rem)/1.35 Fraunces,Georgia,serif; color:#743046; margin:20px auto; }
+.maci-script,.maci-ending,.maci-signature { font:700 clamp(1.7rem,5vw,2.4rem)/1.5 'Dancing Script',cursive; color:#a33551; }
+.maci-whisper { color:#8a655e; font-size:.8rem; margin:15px auto; }
+.maci-open { position:relative; animation:maci-arrive 800ms var(--ease-out) both; }
+@keyframes maci-arrive { from{opacity:0;transform:translateY(24px) scale(.97)} to{opacity:1;transform:none} }
+.maci-heading { padding:20px 0; }
+.maci-heading>svg { color:#ad8050; }
+.maci-heading h3 em { font:700 1.6em 'Dancing Script',cursive; }
+.maci-heading p { color:#8a655e; font-size:.9rem; }
+.maci-tabs { display:flex; justify-content:center; gap:8px; margin:5px auto 32px; border-bottom:1px solid #e2c7b8; }
+.maci-tabs button { padding:15px 12px; background:transparent; font-weight:700; border-bottom:3px solid transparent; min-height:48px; }
+.maci-tabs button[aria-selected=true] { border-color:#a33551; color:#a33551; }
+.maci-postcard { margin:0 auto 32px; max-width:490px; padding:8px; background:#fff; box-shadow:0 12px 40px #69334224; transform:rotate(-1deg); }
+.maci-postcard img { width:100%; }
+.maci-dedication { max-width:520px; margin:30px auto; padding:15px; }
+.maci-dedication p { font:700 clamp(1.35rem,3.5vw,1.8rem)/1.65 'Dancing Script',cursive; margin-bottom:24px; }
+.maci-ending { margin:40px auto 10px; }
+.maci-burst { position:absolute; top:150px; left:50%; pointer-events:none; }
+.maci-burst i { position:absolute; transform-origin:0 0; }
+.maci-burst svg { color:#bc6378; animation:maci-bloom 1400ms var(--ease-out) both; }
+@keyframes maci-bloom { from{transform:translateY(0);opacity:0} 20%{opacity:1} to{transform:translateY(-230px);opacity:0} }
+.maci-world [hidden] { display:none; }
+.maci-motion { margin-top:20px; font-size:.75rem; }
+@media(prefers-reduced-motion:reduce) { .maci-stars,.maci-burst{display:none} }

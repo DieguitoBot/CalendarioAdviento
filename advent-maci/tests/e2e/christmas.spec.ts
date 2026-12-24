@@ -6,6 +6,7 @@ async function openAlbum(page: Page) {
   await page.getByRole('button', { name: 'Omitir animación' }).click();
   await page.getByRole('button', { name: /^Día 24:/ }).click();
   await page.getByRole('button', { name: 'Abrir la caja sorpresa' }).click();
+  await page.getByRole('tab', { name: 'Nuestros recuerdos' }).click();
   const album = page.getByRole('region', { name: 'Galería de recuerdos' });
   await expect(album).toBeVisible();
   await album.scrollIntoViewIfNeeded();
@@ -82,7 +83,7 @@ test('un archivo que falla permite continuar con los otros recuerdos', async ({ 
 test('movimiento reducido permite recorrer el álbum y salir con Escape', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   const album = await openAlbum(page);
-  await expect(page.locator('.christmas-reveal')).toHaveCSS('animation-name', 'none');
+  await expect(page.locator('.maci-open')).toHaveCSS('animation-name', 'none');
   await expect(album.locator('.memory-slide').first()).toHaveCSS('transition-duration', '0s');
   await album.getByRole('button', { name: 'Siguiente recuerdo' }).click();
   await expect(album.getByRole('button', { name: /^Ver recuerdo 2:/ })).toHaveAttribute('aria-pressed', 'true');

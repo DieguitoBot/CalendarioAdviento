@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from 'react';
+import { useState } from 'react';
+import ChristmasFinal from '../components/personal/ChristmasFinal';
 import { Heart, Star, Flower2, ExternalLink, Download, Check } from 'lucide-react';
 import type { Day } from '../content/calendar';
 import { days } from '../content/calendar';
@@ -104,61 +105,8 @@ export function Countdown({ now, target }: {
     now: Date;
     target?: Date;
 }) { const time = countdown(now, target); return time ? <div className="time-parts">{Object.entries(time).map(([key, value]) => <div key={key}><strong>{String(value).padStart(2, '0')}</strong><span>{{ days: 'días', hours: 'horas', minutes: 'minutos', seconds: 'segundos' }[key]}</span></div>)}</div> : <p className="message">{target ? 'La espera terminó. Tu regalo de Navidad ya está disponible.' : 'Las 24 sorpresas ya están disponibles. Puedes disfrutarlas a tu ritmo.'}</p>; }
-function Final({ opened }: { opened: number[] }) {
-    const [revealed, setRevealed] = useState(false);
-    const [cardOpen, setCardOpen] = useState(false);
-    const [saved, setSaved] = useState(false);
-    const dedication = useRef<HTMLDivElement>(null);
-    const hasPhotos = personalDay(24).media.some(item => item.type === 'photo' && item.approvedForPublication);
-    const previousDays = days.filter(day => opened.includes(day.id) && day.id !== 24);
-    useEffect(() => {
-        if (!revealed) return;
-        dedication.current?.focus({ preventScroll: true });
-        const gentle = !window.matchMedia('(prefers-reduced-motion: reduce)').matches && !dedication.current?.closest('.motion-off');
-        dedication.current?.scrollIntoView({ block: 'start', behavior: gentle ? 'smooth' : 'instant' });
-    }, [revealed]);
-    function download() {
-        const text = `Feliz Navidad, ${siteConfig.recipient}\n\n${personalLetter(24, letters.final)}\n\n${siteConfig.signature}`;
-        const escape = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
-        const paragraphs = text.split('\n').map(line => `<p>${escape(line)}</p>`).join('');
-        const html = `<!doctype html><html lang="es"><meta charset="utf-8"><title>Para ${escape(siteConfig.recipient)}</title><style>body{background:#fff9fc;color:#651b40;font:20px/1.8 Georgia;max-width:700px;margin:60px auto;padding:30px;border:2px solid #ffd9e8}h1{font-size:40px}p{white-space:pre-wrap}</style><h1>Feliz Navidad</h1>${paragraphs}</html>`;
-        const url = URL.createObjectURL(new Blob([html], { type: 'text/html;charset=utf-8' }));
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = 'Para-Maci-Navidad.html';
-        a.click();
-        setTimeout(() => URL.revokeObjectURL(url), 1000);
-        setSaved(true);
-    }
-    return <div className="final">
-        <img className="fairy-lights" src={asset('decorations/fairy-lights.svg')} alt="Guirnalda de luces navideñas" />
-        {!revealed && <p className="final-intro"><em>Un último lazo por desatar…</em>Este regalo guarda algo que no cabe en una caja.</p>}
-        <SurpriseBox final onOpened={() => setRevealed(true)} />
-        {revealed && <div className="christmas-reveal">
-            <div className="final-dedication" ref={dedication} tabIndex={-1} aria-label="Tu regalo de Navidad">
-                <img src={asset('decorations/bow-red.svg')} alt="" />
-                <span>PARA TI, CON TODO MI CARIÑO</span>
-                <h3>Lo más bonito es<br /><em>compartirlo contigo.</em></h3>
-                <p>Los regalos se abren. Los momentos se quedan. Estos son algunos de los que quería guardar contigo.</p>
-            </div>
-            {!hasPhotos && <picture><source media="(max-width:600px)" srcSet={asset('hero/hero-mobile.webp')} /><img className="final-scene" src={asset('hero/hero-desktop.webp')} alt="Kitty junto a un árbol navideño y sus regalos" /></picture>}
-            <PersonalContent day={24} includeLetter={false} />
-            <div className="final-letter-heading"><Heart size={14} aria-hidden="true" /> UNAS PALABRAS PARA TI</div>
-            <Letter text={personalLetter(24, letters.final)} />
-            {previousDays.length > 0 && <><h3>Los detalles que ya son tuyos</h3><div className="final-recap">{previousDays.map(day => <figure key={day.id}><img loading="lazy" src={dayArt(day.id, day.character)} alt={day.title} /><figcaption>Día {day.id}</figcaption></figure>)}</div></>}
-            {personalDay(24).songs.length === 0 && <Song second />}
-            <button className="greeting-card" aria-expanded={cardOpen} onClick={() => setCardOpen(!cardOpen)}>
-                <img src={art(`greeting-card/${cardOpen ? 'card-inner-frame' : 'card-cover'}`)} alt="Tarjeta navideña ilustrada" />
-                <span>{cardOpen ? `Feliz Navidad, ${siteConfig.recipient}. ${copy.greeting}` : 'Abre tu tarjeta de Navidad'}</span>
-            </button>
-            <button className="primary" onClick={download}><Download size={18} />Conservar mi tarjeta</button>
-            <p className="small" aria-live="polite">{saved ? 'Tu tarjeta se ha preparado para descargar.' : 'Una tarjeta HTML con tu carta, para guardar y abrir sin conexión.'}</p>
-            <div className="final-goodnight"><img src={asset('characters/hk-hugging-heart.webp')} alt="Hello Kitty abrazando un corazón" loading="lazy" /><p>Feliz Navidad, {siteConfig.recipient}.</p><span>Que vengan muchos más momentos bonitos. ♡</span></div>
-        </div>}
-    </div>;
-}
 export default function Experience({ day, now, opened }: {
     day: Day;
     now: Date;
     opened: number[];
-}) { const [hug, setHug] = useState(0); const personal = personalDay(day.id); return <div className={`experience day-${day.id}`}><span className="eyebrow">DICIEMBRE · DÍA {String(day.id).padStart(2, '0')}</span><h2>{personal.title || day.title}</h2>{personal.showOriginalExperience && <>{day.id === 1 && <Envelope text={personalLetter(1, letters.first)}/>} {day.id === 2 && <Hearts />}{day.id === 3 && personal.songs.length === 0 && <Song />}{day.id === 4 && <><div className="cocoa"><i /><i /><i /><div className="mug"><Heart fill="currentColor"/></div><div className="saucer"/></div><p className="message">{copy.cocoa}</p></>}{day.id === 5 && <Bouquet />}{day.id === 6 && <Envelope text={personalLetter(6, letters.sixth)}/>} {day.id === 7 && <Sky />}{day.id === 8 && <><div className={`hug-scene ${hug ? 'hugging' : ''}`} key={hug}><img src={asset('characters/hk-hugging-heart.webp')} alt="Hello Kitty abrazando un corazón de peluche"/>{hug > 0 && <div className="hug-hearts"><Heart /><Heart /><Heart /></div>}</div><button className="primary" onClick={() => setHug(hug + 1)}><Heart size={18}/>Recibir un abrazo</button><p aria-live="polite">{hug ? copy.hug.received : copy.hug.waiting}</p></>}{day.id === 9 && <Wish />}{day.id === 10 && personal.songs.length === 0 && <Song second/>}{day.id === 11 && <Jar />}{day.id === 12 && <SurpriseBox midpoint/>}{day.id === 13 && <Garden />}{day.id === 14 && !personal.media.some(item => item.type === 'photo') && <Album />}{day.id === 15 && <Puzzle />}{day.id === 16 && <Adventure />}{day.id === 17 && <Qualities />}{day.id === 18 && <><div className="night-scene"><img className="moon" src={art('starry-sky/crescent-moon')} alt="Luna entre estrellas"/><img className="sleeping" src={asset('characters/hk-sleeping-blanket.webp')} alt="Kitty acurrucada en una manta"/><span className="night-snow" aria-hidden="true">✧ · ✧ · ✧</span></div><p className="message">{copy.night}</p><a href={music.seasons.url} target="_blank" rel="noreferrer">Una canción para acompañar este momento <ExternalLink size={15}/></a></>}{day.id === 19 && <SurpriseBox />}{day.id === 20 && <Tree />}{day.id === 21 && <Sky connect/>}{day.id === 22 && <Vouchers />}{day.id === 23 && <><img className="day-illustration" src={asset('gifts/gift-stars-snow-special.svg')} alt="Un regalo especial aguarda la Navidad"/><p>{copy.lastWait}</p><Countdown now={now} target={unlockDate(24)}/></>}{day.id === 24 && <Final opened={opened}/>}</>}{(day.id !== 24 || !personal.showOriginalExperience) && <PersonalContent day={day.id} includeLetter={!personal.showOriginalExperience || ![1, 6].includes(day.id)}/>}</div>; }
+}) { const [hug, setHug] = useState(0); const personal = personalDay(day.id); return <div className={`experience day-${day.id}`}><span className="eyebrow">DICIEMBRE · DÍA {String(day.id).padStart(2, '0')}</span><h2>{personal.title || day.title}</h2>{personal.showOriginalExperience && <>{day.id === 1 && <Envelope text={personalLetter(1, letters.first)}/>} {day.id === 2 && <Hearts />}{day.id === 3 && personal.songs.length === 0 && <Song />}{day.id === 4 && <><div className="cocoa"><i /><i /><i /><div className="mug"><Heart fill="currentColor"/></div><div className="saucer"/></div><p className="message">{copy.cocoa}</p></>}{day.id === 5 && <Bouquet />}{day.id === 6 && <Envelope text={personalLetter(6, letters.sixth)}/>} {day.id === 7 && <Sky />}{day.id === 8 && <><div className={`hug-scene ${hug ? 'hugging' : ''}`} key={hug}><img src={asset('characters/hk-hugging-heart.webp')} alt="Hello Kitty abrazando un corazón de peluche"/>{hug > 0 && <div className="hug-hearts"><Heart /><Heart /><Heart /></div>}</div><button className="primary" onClick={() => setHug(hug + 1)}><Heart size={18}/>Recibir un abrazo</button><p aria-live="polite">{hug ? copy.hug.received : copy.hug.waiting}</p></>}{day.id === 9 && <Wish />}{day.id === 10 && personal.songs.length === 0 && <Song second/>}{day.id === 11 && <Jar />}{day.id === 12 && <SurpriseBox midpoint/>}{day.id === 13 && <Garden />}{day.id === 14 && !personal.media.some(item => item.type === 'photo') && <Album />}{day.id === 15 && <Puzzle />}{day.id === 16 && <Adventure />}{day.id === 17 && <Qualities />}{day.id === 18 && <><div className="night-scene"><img className="moon" src={art('starry-sky/crescent-moon')} alt="Luna entre estrellas"/><img className="sleeping" src={asset('characters/hk-sleeping-blanket.webp')} alt="Kitty acurrucada en una manta"/><span className="night-snow" aria-hidden="true">✧ · ✧ · ✧</span></div><p className="message">{copy.night}</p><a href={music.seasons.url} target="_blank" rel="noreferrer">Una canción para acompañar este momento <ExternalLink size={15}/></a></>}{day.id === 19 && <SurpriseBox />}{day.id === 20 && <Tree />}{day.id === 21 && <Sky connect/>}{day.id === 22 && <Vouchers />}{day.id === 23 && <><img className="day-illustration" src={asset('gifts/gift-stars-snow-special.svg')} alt="Un regalo especial aguarda la Navidad"/><p>{copy.lastWait}</p><Countdown now={now} target={unlockDate(24)}/></>}{day.id === 24 && <ChristmasFinal />}</>}{(day.id !== 24 || !personal.showOriginalExperience) && <PersonalContent day={day.id} includeLetter={!personal.showOriginalExperience || ![1, 6].includes(day.id)}/>}</div>; }

@@ -66,3 +66,7 @@ Validación local de la nueva versión con las dependencias reales y Chromium. E
 - El lockfile queda versionado. Los originales de `Fotos/` y las capturas generadas permanecen locales; las seis copias publicadas se declaran individualmente en `personal.json`.
 
 Las capturas se regeneran con Playwright y se conservan en el artefacto de Actions. La comprobación local utiliza Chromium con tamaños móviles; no equivale a probar un teléfono físico o Safari.
+
+## Postal personal y escenario del día 24
+
+La tarjeta HTML fue sustituida por una postal PNG generada a partir de `Maci.jpeg`, con dedicatoria y caligrafía. El final ahora incluye una entrada con retrato, apertura con corazones, partículas ambientales con pausa y pestañas para la dedicatoria y los recuerdos. Se conserva el álbum de seis fotos.
